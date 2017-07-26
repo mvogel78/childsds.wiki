@@ -20,7 +20,7 @@
 ** UK
 | Reference | comments | pubmed link | childsds ref information |
 |-----------+----------+-------------+--------------------------|
-| UK/WHO    |          |             | [[file:UK_WHO.ref][ukwho.org]]                         |
+| UK/WHO    |          |             | [[file:UK_WHO.org][ukwho.ref]]                         |
 
 * America
 ** US
