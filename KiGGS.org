@@ -1,0 +1,29 @@
+* Related Publications
+ - Kohse, K.P., 2014. KiGGS — The German survey on children’s health as data base for reference intervals and beyond. Clinical Biochemistry 47, 742–743. doi:10.1016/j.clinbiochem.2014.05.039
+ - Neuhauser, H., Schienkiewitz, A., Rosario, A.S., Dortschy, R., Kurth, B.-M., 2013. Referenzperzentile für anthropometrische Ma\s szahlen und Blutdruck aus der Studie zur Gesundheit von Kindern und Jugendlichen in Deutschland (KiGGS).
+
+* Available References
+
+| measurement           | item         | fitting distribution | min age | max age |
+|-----------------------+--------------+----------------------+---------+---------|
+| BMI                   | BMI          | BCCG                 |    0.33 |      18 |
+| Height                | height       | BCCG                 |    0.33 |      18 |
+| Weight                | weight       | BCCG                 |    0.33 |      18 |
+| Head circumference    | hc           | BCCG                 |    0.33 |      18 |
+|-----------------------+--------------+----------------------+---------+---------|
+| Waist circumference   | waist        | BCCG                 |      11 |      18 |
+| Hip circumference     | hip          | BCCG                 |      11 |      18 |
+| Waist-to-Hip ratio    | whr          | BCCG                 |      11 |      18 |
+| Waist-to-Height ratio | whtr         | BCCG                 |      11 |      18 |
+|-----------------------+--------------+----------------------+---------+---------|
+| Skinfold triceps      | sftriceps    | BCCG                 |    0.33 |      18 |
+| Skinfold subscapular  | sf_subscap   | BCCG                 |    0.33 |      18 |
+| Skinfold sum          | skinfold_sum | BCCG                 |    0.33 |      18 |
+|-----------------------+--------------+----------------------+---------+---------|
+| Body fat              | bodyfat      | BCCG                 |       8 |      18 |
+|-----------------------+--------------+----------------------+---------+---------|
+
+* R Object
+
+  - kiggs.ref
+

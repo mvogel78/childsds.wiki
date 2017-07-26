@@ -6,4 +6,11 @@
 
 
 * Europe
+** Germany
+| Reference          | comments                                                                             | pubmed link | childsds ref |
+|--------------------+--------------------------------------------------------------------------------------+-------------+--------------|
+| Kromeyer-Hauschild | + correction for gestational age (Voigt) and age 18-92.5 from the German Mikrozensus |             | [[file:Kromeyer-Hauschild.org][kro.ref]]      |
+| KiGGS              | [[http://www.rki.de/DE/Content/Gesundheitsmonitoring/Gesundheitsberichterstattung/GBEDownloadsB/KiGGS_Referenzperzentile.html][KiGGS_Referenzperzentile]]                                                             |             | [[file:KiGGS.org][kiggs.ref]]    |
+
+
 * America

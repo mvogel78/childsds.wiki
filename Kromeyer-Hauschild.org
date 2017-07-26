@@ -1,0 +1,22 @@
+* Related Publications
+ - Kromeyer-Hauschild, K., Dortschy, R., Stolzenberg, H., Neuhauser, H., Rosario, A.S., 2011. Nationally representative waist circumference percentiles in German adolescents aged 11.0-18.0 years. Int J Pediatr Obes 6, e129-137. doi:10.3109/17477166.2010.490267
+ - Kromeyer-Hauschild, K., Wabitsch, M., Kunze, D., Geller, F., Geiss, H.C., Hesse, V., Von Hippel, A., Jaeger, U., Johnsen, D., Korte, W., others, 2001. Percentiles of body mass index in children and adolescents evaluated from different regional German studies. Monatsschrift fur Kinderheilkunde 149, 807–818.
+ - Kromeyer-Hauschild, K., Wabitsch, M., Kunze, D., Geller, F., Geiss, H.C., Hesse, V., von Hippel, A., Jaeger, U., Johnsen, D., Korte, W., others, 2001. Perzentile für den Body-mass-Index für das Kindes-und Jugendalter unter Heranziehung verschiedener deutscher Stichproben. Monatsschrift Kinderheilkunde 149, 807–818.
+ - Kromeyer-Hauschild, K., Neuhauser, H., Schaffrath Rosario, A., Schienkiewitz, A., 2013. Abdominal obesity in German adolescents defined by waist-to-height ratio and its association to elevated blood pressure: the KiGGS study. Obes Facts 6, 165–175. doi:10.1159/000351066
+
+
+* Available References
+
+| measurement         | item   | fitting distribution | min age | max age |
+|---------------------+--------+----------------------+---------+---------|
+| BMI                 | BMI    | BCCG                 |       0 |    92.5 |
+| Height              | height | BCCG                 |    -0.3 |    92.5 |
+| Weight              | weight | BCCG                 |    -0.3 |    92.5 |
+|---------------------+--------+----------------------+---------+---------|
+| Waist circumference | waist  | BCCG                 |      11 |      18 |
+|---------------------+--------+----------------------+---------+---------|
+
+
+* R Object
+
+  - kro.ref
