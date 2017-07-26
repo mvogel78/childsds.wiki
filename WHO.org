@@ -1,0 +1,24 @@
+* Publications
+- De Onis, M., Onyango, A., Borghi, E., Siyam, A., Blössner, M., Lutter, C., others, 2012. Worldwide implementation of the WHO child growth standards. Public Health Nutr 15, 1603–1610.
+- de Onis, M., Onyango, A.W., 2008. Comparison of the WHO Child Growth Standards and the CDC 2000 Growth Charts. Lancet 371, 204–204.
+- De Onis, M., Onyango, A.W., Borghi, E., Garza, C., Yang, H., others, 2006. Comparison of the World Health Organization (WHO) Child Growth Standards and the National Center for Health Statistics/WHO international growth reference: implications for child health programmes. Public health nutrition 9, 942.
+- Onis, M., 2006. WHO Child Growth Standards based on length/height, weight and age. Acta paediatrica 95, 76–85.
+
+* Available references
+
+| measurement          | item      | fitting distribution | min age | maxage |
+|----------------------+-----------+----------------------+---------+--------|
+| BMI                  | bmi       | BCCG                 |       0 |      5 |
+| Height               | height    | BCCG                 |       0 |      5 |
+| Weight               | weight    | BCCG                 |       0 |      5 |
+| Head circumference   | hc        | BCCG                 |       0 |      5 |
+|----------------------+-----------+----------------------+---------+--------|
+| Weight for Length    | wfl       | BCCG                 |    65cm |  120cm |
+| Weight for Length    | wfl2      | BCCG                 |    45cm |  110cm |
+|----------------------+-----------+----------------------+---------+--------|
+| skinfold subscapular | sfsubscap | BCCG                 |    0.25 |      5 |
+| skinfold triceps     | sftriceps | BCCG                 |    0.25 |      5 |
+|----------------------+-----------+----------------------+---------+--------|
+| armcircumference     | armc      | BCCG                 |    0.25 |      5 |
+
+
