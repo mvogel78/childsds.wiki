@@ -1,0 +1,21 @@
+* Related Publications
+  - Chaves, R., Baxter-Jones, A., Souza, M., Santos, D. & Maia, J. Height, weight, body composition, and waist circumference references for 7-to 17-year-old children from rural Portugal. HOMO-Journal of Comparative Human Biology 66, 264–277 (2015)
+
+
+* Available References
+
+| measurement         | item    | fitting distribution | min age | max age |
+|---------------------+---------+----------------------+---------+---------|
+| BMI                 | bmi     | BCCG                 |       7 |      17 |
+| Height              | height  | BCCG                 |       7 |      17 |
+| Weight              | weight  | BCCG                 |       7 |      17 |
+|---------------------+---------+----------------------+---------+---------|
+| Waist circumference | wc      | BCCG                 |       7 |      17 |
+| Body fat            | bodyfat | BCCG                 |       7 |      17 |
+|---------------------+---------+----------------------+---------+---------|
+
+
+
+* R Object
+
+  - portug.ref
