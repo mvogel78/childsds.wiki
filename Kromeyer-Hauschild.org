@@ -9,7 +9,7 @@
 
 | measurement         | item   | fitting distribution | min age | max age |
 |---------------------+--------+----------------------+---------+---------|
-| BMI                 | BMI    | BCCG                 |       0 |    92.5 |
+| BMI                 | bmi    | BCCG                 |       0 |    92.5 |
 | Height              | height | BCCG                 |    -0.3 |    92.5 |
 | Weight              | weight | BCCG                 |    -0.3 |    92.5 |
 |---------------------+--------+----------------------+---------+---------|

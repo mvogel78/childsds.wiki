@@ -1,16 +1,20 @@
 * International
-| Reference                                  | comments                                                                       | pubmed link | childsds ref |
-|--------------------------------------------+--------------------------------------------------------------------------------+-------------+--------------|
-| WHO Child Growth Standards                 | [[http://www.who.int/childgrowth/publications/global_implementation.pdf][Worldwide implementation of the WHO Child Growth Standards]]                     | [[https://www.ncbi.nlm.nih.gov/pubmed/22717390][22717390]]    | [[file:WHO.org][who.ref]]      |
-| WHO Growth Charts for School-aged children | [[http://www.scielosp.org/scielo.php?pid=S0042-96862007000900010&script=sci_arttext&tlng=pt][Development of a WHO growth reference for school-aged children and adolescents]] | [[https://www.ncbi.nlm.nih.gov/pubmed/18026621][18026621]]    | [[file:WHO-2007.org][who2007.ref]]  |
+| Reference                                  | comments                                                                       | pubmed link | childsds ref information |
+|--------------------------------------------+--------------------------------------------------------------------------------+-------------+--------------------------|
+| WHO Child Growth Standards                 | [[http://www.who.int/childgrowth/publications/global_implementation.pdf][Worldwide implementation of the WHO Child Growth Standards]]                     | [[https://www.ncbi.nlm.nih.gov/pubmed/22717390][22717390]]    | [[file:WHO.org][who.ref]]                  |
+| WHO Growth Charts for School-aged children | [[http://www.scielosp.org/scielo.php?pid=S0042-96862007000900010&script=sci_arttext&tlng=pt][Development of a WHO growth reference for school-aged children and adolescents]] | [[https://www.ncbi.nlm.nih.gov/pubmed/18026621][18026621]]    | [[file:WHO-2007.org][who2007.ref]]              |
 
 
 * Europe
 ** Germany
-| Reference          | comments                                                                             | pubmed link | childsds ref |
-|--------------------+--------------------------------------------------------------------------------------+-------------+--------------|
-| Kromeyer-Hauschild | + correction for gestational age (Voigt) and age 18-92.5 from the German Mikrozensus |             | [[file:Kromeyer-Hauschild.org][kro.ref]]      |
-| KiGGS              | [[http://www.rki.de/DE/Content/Gesundheitsmonitoring/Gesundheitsberichterstattung/GBEDownloadsB/KiGGS_Referenzperzentile.html][KiGGS_Referenzperzentile]]                                                             |             | [[file:KiGGS.org][kiggs.ref]]    |
+| Reference          | comments                                                                             | pubmed link | childsds ref information |
+|--------------------+--------------------------------------------------------------------------------------+-------------+--------------------------|
+| Kromeyer-Hauschild | + correction for gestational age (Voigt) and age 18-92.5 from the German Mikrozensus |             | [[file:Kromeyer-Hauschild.org][kro.ref]]                  |
+| KiGGS              | [[http://www.rki.de/DE/Content/Gesundheitsmonitoring/Gesundheitsberichterstattung/GBEDownloadsB/KiGGS_Referenzperzentile.html][KiGGS_Referenzperzentile]]                                                             |             | [[file:KiGGS.org][kiggs.ref]]                |
 
 
 * America
+** US
+| Reference              | comments                           | pubmed link | childsds ref information |
+|------------------------+------------------------------------+-------------+--------------------------|
+| 2000 CDC Growth Charts | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |             | [[file:CDC.org][cdc.ref]]                  |
