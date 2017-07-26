@@ -1,8 +1,9 @@
 * International
-| Reference                  | publication                                                | pubmed link | childsds ref |
-|----------------------------+------------------------------------------------------------+-------------+--------------|
-| WHO Child Growth Standards | [[http://www.who.int/childgrowth/publications/global_implementation.pdf][Worldwide implementation of the WHO Child Growth Standards]] | [[https://www.ncbi.nlm.nih.gov/pubmed/22717390][22717390]]    | [[file:WHO.org][who.ref]]      |
-|                            |                                                            |             |              |
+| Reference                                  | comments                                                                       | pubmed link | childsds ref |
+|--------------------------------------------+--------------------------------------------------------------------------------+-------------+--------------|
+| WHO Child Growth Standards                 | [[http://www.who.int/childgrowth/publications/global_implementation.pdf][Worldwide implementation of the WHO Child Growth Standards]]                     | [[https://www.ncbi.nlm.nih.gov/pubmed/22717390][22717390]]    | [[file:WHO.org][who.ref]]      |
+| WHO Growth Charts for School-aged children | [[http://www.scielosp.org/scielo.php?pid=S0042-96862007000900010&script=sci_arttext&tlng=pt][Development of a WHO growth reference for school-aged children and adolescents]] | [[https://www.ncbi.nlm.nih.gov/pubmed/18026621][18026621]]    | [[file:WHO-2007.org][who2007.ref]]  |
+
 
 * Europe
 * America
