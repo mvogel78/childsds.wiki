@@ -1,0 +1,22 @@
+* Related Publications
+  - Cole, T.J., Williams, A.F., Wright, C.M., RCPCH Growth Chart Expert Group, 2011. Revised birth centiles for weight, length and head circumference in the UK-WHO growth charts. Ann. Hum. Biol. 38, 7–11. doi:10.3109/03014460.2011.544139
+  - Wright, C.M., Williams, A.F., Elliman, D., Bedford, H., Birks, E., Butler, G., Sachs, M., Moy, R.J., Cole, T.J., 2010. Using the new UK-WHO growth charts. BMJ 340, c1140–c1140.
+
+
+
+* Available References
+
+| measurement        | item   | fitting distribution | min age | max age |
+|--------------------+--------+----------------------+---------+---------|
+| BMI                | bmi    | BCCG                 |    0.04 |      20 |
+| Height             | height | BCCG                 |   -0.28 |      20 |
+| Weight             | weight | BCCG                 |   -0.33 |      20 |
+|--------------------+--------+----------------------+---------+---------|
+| Head circumference | hc     | BCCG                 |   -0.33 | 17      |
+|--------------------+--------+----------------------+---------+---------|
+
+
+
+* R Object
+
+  - ukwho.ref

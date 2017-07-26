@@ -6,12 +6,21 @@
 
 
 * Europe
+
+** Belgium
+| Reference           | comments | pubmed link | childsds ref information |
+|---------------------+----------+-------------+--------------------------|
+| Flandern references |          |             | [[file:Flandern.org][belgium.ref]]              |
 ** Germany
 | Reference          | comments                                                                             | pubmed link | childsds ref information |
 |--------------------+--------------------------------------------------------------------------------------+-------------+--------------------------|
 | Kromeyer-Hauschild | + correction for gestational age (Voigt) and age 18-92.5 from the German Mikrozensus |             | [[file:Kromeyer-Hauschild.org][kro.ref]]                  |
 | KiGGS              | [[http://www.rki.de/DE/Content/Gesundheitsmonitoring/Gesundheitsberichterstattung/GBEDownloadsB/KiGGS_Referenzperzentile.html][KiGGS_Referenzperzentile]]                                                             |             | [[file:KiGGS.org][kiggs.ref]]                |
 
+** UK
+| Reference | comments | pubmed link | childsds ref information |
+|-----------+----------+-------------+--------------------------|
+| UK/WHO    |          |             | [[file:UK_WHO.ref][ukwho.org]]                         |
 
 * America
 ** US
