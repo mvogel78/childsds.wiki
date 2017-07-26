@@ -1,3 +1,6 @@
 * International
+| Reference                  | publication                                                           | pubmed link |
+|----------------------------+-----------------------------------------------------------------------+-------------|
+| WHO Child Growth Standards | http://www.who.int/childgrowth/publications/global_implementation.pdf |             |
 * Europe
 * America
