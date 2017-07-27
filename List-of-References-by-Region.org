@@ -10,7 +10,7 @@
 ** Belgium
 | Reference           | comments | pubmed link | childsds ref information |
 |---------------------+----------+-------------+--------------------------|
-| Flandern references |          |             | [[file:Flandern.org][belgium.ref]]              |
+| Flandern references |          | [[https://www.ncbi.nlm.nih.gov/pubmed/19919503][19919503]]            | [[file:Flandern.org][belgium.ref]]              |
 ** Germany
 | Reference          | comments                                                                             | pubmed link | childsds ref information |
 |--------------------+--------------------------------------------------------------------------------------+-------------+--------------------------|
