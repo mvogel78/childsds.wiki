@@ -1,0 +1,16 @@
+* Related Publications
+  - Zhang, Y.-Q., Li, H., Wu, H.-H., Zong, X.-N., Zhu, Z.-H., Pan, Y., Li, J., Zheng, X.-R., Wei, M., Tong, M.-L., Zhou, A.-F., Hu, Y., Chen, W., Zhu, K., Yu, Y., 2017. The 5th national survey on the physical growth and development of children in the nine cities of China: Anthropometric measurements of Chinese children under 7 years in 2015. Am J Phys Anthropol 163, 497–509. doi:10.1002/ajpa.23224
+  - Zong, X.-N., Li, H., 2013. Construction of a New Growth References for China Based on Urban Chinese Children: Comparison with the WHO Growth Standards. PLOS ONE 8, e59569. doi:10.1371/journal.pone.0059569
+  
+
+* Available Reference Tables
+| measurement        | item   | fitting distribution | min age | max age |
+|--------------------+--------+----------------------+---------+---------|
+| [[file:BMI.org][BMI]]                | BMI    | BCCG                 |       0 |      18 |
+| Height             | height | BCCG                 |       0 |      18 |
+| Weight             | weight | BCCG                 |       0 |      18 |
+| Head circumference | hc     | BCCG                 |       0 |      18 |
+
+
+* R Object
+ - zong13.ref

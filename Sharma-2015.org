@@ -1,0 +1,17 @@
+* Related Publications
+- Sharma, A.K., Metzger, D.L., Daymont, C., Hadjiyannakis, S., Rodd, C.J., 2015. LMS tables for waist-circumference and waist-height ratio Z-scores in children aged 5-19 y in NHANES III: association with cardio-metabolic risks. Pediatric research.
+
+* Available Reference Tables
+
+| measurement           | item  | fitting distribution | min age | max age |
+|-----------------------+-------+----------------------+---------+---------|
+| Waist circumference   | waist | BCCG                 |       5 |      19 |
+| Waist-to-Height ratio | whtr  | BCCG                 |       5 |      19 |
+|-----------------------+-------+----------------------+---------+---------|
+
+
+
+* R Object
+
+  - us.ref
+

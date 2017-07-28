@@ -8,4 +8,6 @@
 | [[file:Flandern.org][belgium.ref]] | bmi  | [[file:List-of-References-by-Region.org#Belgium][Belgium/Flandern]] |       2 |      21 |      |
 | [[file:WHO.org][who.ref]]     | bmi  | [[file:List-of-References-by-Region.org#International][International]]    |       0 |       5 |      |
 | [[file:WHO-2007.org][who2007.ref]] | bmi  | [[file:List-of-References-by-Region.org#International][International]]    |       5 |      19 | 2007 |
+| [[file:China-Zong-2013.org][zong13.ref]]  | bmi  | [[file:List-of-References-by-Region.org][Asia]]             |       0 |         |   18 |
+
 

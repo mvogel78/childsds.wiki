@@ -1,3 +1,17 @@
+#+OPTIONS: ':nil *:t -:t ::t <:t H:3 \n:nil ^:t arch:headline
+#+OPTIONS: author:t broken-links:nil c:nil creator:nil
+#+OPTIONS: d:(not "LOGBOOK") date:t e:t email:nil f:t inline:t num:t
+#+OPTIONS: p:nil pri:nil prop:nil stat:t tags:t tasks:t tex:t
+#+OPTIONS: timestamp:t title:t toc:t todo:t |:t
+#+TITLE: List-of-Reference-Tables-by-Region
+#+DATE: <2017-07-28 Fr>
+#+AUTHOR: Mandy Vogel
+#+EMAIL: mvogel@life.uni-leipzig.de
+#+LANGUAGE: en
+#+SELECT_TAGS: export
+#+EXCLUDE_TAGS: noexport
+#+CREATOR: Emacs 25.1.50.2 (Org mode 9.0.9)
+
 * International
 | Reference                                  | comments                                                                       | pubmed link | childsds ref information |
 |--------------------------------------------+--------------------------------------------------------------------------------+-------------+--------------------------|
@@ -5,12 +19,29 @@
 | WHO Growth Charts for School-aged children | [[http://www.scielosp.org/scielo.php?pid=S0042-96862007000900010&script=sci_arttext&tlng=pt][Development of a WHO growth reference for school-aged children and adolescents]] | [[https://www.ncbi.nlm.nih.gov/pubmed/18026621][18026621]]    | [[file:WHO-2007.org][who2007.ref]]              |
 
 
+
+
+* America
+** US
+| Reference                     | comments                           | pubmed link | childsds ref information | year |
+|-------------------------------+------------------------------------+-------------+--------------------------+------|
+| 2000 CDC Growth Charts        | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |             | [[file:CDC.org][cdc.ref]]                  |      |
+| Sharma waist, Waist-to-Height |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/26331767][26331767]]    | [[file:Sharma-2015.org][us.ref]]                   | 2015 |
+
+
+* Asia
+** China
+| Reference                               | comments | pubmed link | childsds ref information | year |
+|-----------------------------------------+----------+-------------+--------------------------+------|
+| Reference values Urban Chinese Children |          | [[https://www.ncbi.nlm.nih.gov/pubmed/23527219][23527219]]    | [[file:China-Zong-2013.org][zong13.ref]]               | 2013 |
+
+
 * Europe
 
 ** Belgium
 | Reference           | comments | pubmed link | childsds ref information |
 |---------------------+----------+-------------+--------------------------|
-| Flandern references |          | [[https://www.ncbi.nlm.nih.gov/pubmed/19919503][19919503]]            | [[file:Flandern.org][belgium.ref]]              |
+| Flandern references |          | [[https://www.ncbi.nlm.nih.gov/pubmed/19919503][19919503]]    | [[file:Flandern.org][belgium.ref]]              |
 ** Germany
 | Reference          | comments                                                                             | pubmed link | childsds ref information |
 |--------------------+--------------------------------------------------------------------------------------+-------------+--------------------------|
@@ -27,9 +58,3 @@
 | Reference | comments | pubmed link | childsds ref information |
 |-----------+----------+-------------+--------------------------|
 | UK/WHO    |          |             | [[file:UK_WHO.org][ukwho.ref]]                |
-
-* America
-** US
-| Reference              | comments                           | pubmed link | childsds ref information |
-|------------------------+------------------------------------+-------------+--------------------------|
-| 2000 CDC Growth Charts | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |             | [[file:CDC.org][cdc.ref]]                  |

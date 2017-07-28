@@ -2,11 +2,11 @@
   - Roelants, M., Hauspie, R., Hoppenbrouwers, K., 2009. References for growth and pubertal development from birth to 21 years in Flanders, Belgium. Annals of Human Biology 36, 680–694. doi:10.3109/03014460903049074
 
 
-* Available References
+* Available Reference Tables
 
 | measurement        | item   | fitting distribution | min age | max age |
 |--------------------+--------+----------------------+---------+---------|
-| BMI                | bmi    | BCCG                 |       2 |      21 |
+| [[file:BMI.org][BMI]]                | bmi    | BCCG                 |       2 |      21 |
 | Height             | height | BCCG                 |       0 |      21 |
 | Weight             | weight | BCCG                 |       0 |      21 |
 |--------------------+--------+----------------------+---------+---------|

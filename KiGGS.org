@@ -2,11 +2,11 @@
  - Kohse, K.P., 2014. KiGGS — The German survey on children’s health as data base for reference intervals and beyond. Clinical Biochemistry 47, 742–743. doi:10.1016/j.clinbiochem.2014.05.039
  - Neuhauser, H., Schienkiewitz, A., Rosario, A.S., Dortschy, R., Kurth, B.-M., 2013. Referenzperzentile für anthropometrische Ma\s szahlen und Blutdruck aus der Studie zur Gesundheit von Kindern und Jugendlichen in Deutschland (KiGGS).
 
-* Available References
+* Available Reference Tables
 
 | measurement           | item         | fitting distribution | min age | max age |
 |-----------------------+--------------+----------------------+---------+---------|
-| BMI                   | BMI          | BCCG                 |    0.33 |      18 |
+| [[file:BMI.org][BMI]]                   | BMI          | BCCG                 |    0.33 |      18 |
 | Height                | height       | BCCG                 |    0.33 |      18 |
 | Weight                | weight       | BCCG                 |    0.33 |      18 |
 | Head circumference    | hc           | BCCG                 |    0.33 |      18 |
