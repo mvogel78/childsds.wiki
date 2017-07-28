@@ -26,7 +26,8 @@
 ** Turkey
 | Reference                      | comments | pubmed link | childsds ref information |
 |--------------------------------+----------+-------------+--------------------------|
-| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    |                          |
+| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    | [[file:Turkey.org][turkish.ref]]              |
+|                                |          |             |                          |
 
 * Europe
 ** Belgium
@@ -58,7 +59,8 @@
 ** Turkey
 | Reference                      | comments | pubmed link | childsds ref information |
 |--------------------------------+----------+-------------+--------------------------|
-| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    |                          |
+| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    | [[file:Turkey.org][turkish.ref]]              |
+|                                |          |             |                          |
 
 ** UK
 | Reference | comments | pubmed link | childsds ref information |
