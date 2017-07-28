@@ -1,5 +1,4 @@
 * Antropometric
-** [[file:BMI.org][BMI]]
 ** [[file:Height.org][Height]]
 ** [[file:Weight.org][Weight]]
 ** [[file:BMI.org][BMI]]
