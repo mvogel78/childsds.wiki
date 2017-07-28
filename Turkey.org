@@ -1,0 +1,15 @@
+* Related Publications
+  - Hatipoglu, N. et al. Waist circumference percentiles for 7- to 17-year-old Turkish children and adolescents. Eur J Pediatr 167, 383-389 (2008)
+  - Bundak, R. et al. Body mass index references for Turkish children. Acta Paediatrica 95, 194-198 (2006).  
+
+* Available References
+
+| measurement         | item       | fitting distribution | min age | max age |
+|---------------------+------------+----------------------+---------+---------|
+| [[file:BMI.org][BMI]]                 | bmi_bundak | BCCG                 |       6 |      18 |
+| [[file:Waist-circumference.org][Waist circumference]] | wc_hati    | BCCG                 |       7 |      17 |
+|---------------------+------------+----------------------+---------+---------|
+
+* R Object
+
+  - turkish.ref

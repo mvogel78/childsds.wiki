@@ -1,0 +1,13 @@
+* Related Publications
+  - Fredriks, A.M., Van Buuren, S., Burgmeijer, R.J., Meulmeester, J.F., Beuker, R.J., Brugman, E., Roede, M.J., Verloove-Vanhorick, S.P., Wit, J.-M., 2000a. Continuing positive secular growth change in The Netherlands 1955–1997. Pediatric research 47, 316–323.
+  - Fredriks, A.M., van Buuren, S., Wit, J.M., Verloove-Vanhorick, S.P., 2000b. Body index measurements in 1996–7 compared with 1980. Archives of disease in childhood 82, 107–112.
+
+
+* Available References
+| measurement                                      | item    | fitting distribution | min age | maxage |
+|--------------------------------------------------+---------+----------------------+---------+--------|
+| [[file:BMI.org][BMI]]                                              | bmi     | BCCG                 |     0.4 |     20 |
+|--------------------------------------------------+---------+----------------------+---------+--------|
+
+* R object
+ - nl3.ref

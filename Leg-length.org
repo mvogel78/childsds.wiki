@@ -1,0 +1,4 @@
+| ref object     | item      | region | min age | max age | year           | comments               |
+|----------------+-----------+--------+---------+---------+----------------+------------------------|
+| [[file:Nederlands-Fredriks-05.org][fredriks05.ref]] | leglength | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |    0.25 |      21 | 1996/97 (2005) | Nederlands-Fredriks-05 |
+

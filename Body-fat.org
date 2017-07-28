@@ -1,3 +1,5 @@
 | ref object | item    | region | min age | max age | year | comments |
 |------------+---------+--------+---------+---------+------+----------|
-| [[file:KiGGS.org][kiggs.ref]]  | bodyfat | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |    8    |      18 |      | Germany  |
+| [[file:KiGGS.org][kiggs.ref]]  | bodyfat | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       8 |      18 |      | Germany  |
+| [[Portugal.org][portug.ref]] | bodyfat | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       7 |      17 |      | Portugal |
+

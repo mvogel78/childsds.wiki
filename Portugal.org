@@ -6,15 +6,13 @@
 
 | measurement         | item    | fitting distribution | min age | max age |
 |---------------------+---------+----------------------+---------+---------|
-| BMI                 | bmi     | BCCG                 |       7 |      17 |
-| Height              | height  | BCCG                 |       7 |      17 |
-| Weight              | weight  | BCCG                 |       7 |      17 |
+| [[file:BMI.org][BMI]]                 | bmi     | BCCG                 |       7 |      17 |
+| [[file:Height.org][Height]]              | height  | BCCG                 |       7 |      17 |
+| [[file:Weight.org][Weight]]              | weight  | BCCG                 |       7 |      17 |
 |---------------------+---------+----------------------+---------+---------|
-| Waist circumference | wc      | BCCG                 |       7 |      17 |
-| Body fat            | bodyfat | BCCG                 |       7 |      17 |
+| [[file:Waist-circumference.org][Waist circumference]] | wc      | BCCG                 |       7 |      17 |
+| [[file:Body-fat.org][Body fat]]            | bodyfat | BCCG                 |       7 |      17 |
 |---------------------+---------+----------------------+---------+---------|
-
-
 
 * R Object
 

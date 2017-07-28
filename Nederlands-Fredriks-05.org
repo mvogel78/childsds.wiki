@@ -1,0 +1,11 @@
+* Related Publications
+  - Fredriks, A. M. et al. Nationwide age references for sitting height, leg length, and sitting height/height ratio, and their diagnostic value for disproportionate growth disorders. Archives of Disease in Childhood 90, 807-812 (2005)
+* Available Reference Tables
+| measurement                    | item           | fitting distribution | min age | maxage |
+|--------------------------------+----------------+----------------------+---------+--------|
+| [[file:Sitting-height.org][sitting height]]                 | sitt           | BCCG                 |    0.25 |     21 |
+| [[file:Sitting-height-to-height-ratio.org][sitting height to height ratio]] | sittoverheight | BCCG                 |    0.25 |     21 |
+| [[file:Leg-length.org][leg length]]                     | leglength      | BCCG                 |    0.25 |     21 |
+
+* R object
+  - fredriks05.ref

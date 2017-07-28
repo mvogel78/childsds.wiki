@@ -2,7 +2,8 @@
 ** [[file:Height.org][Height]]
 ** [[file:Weight.org][Weight]]
 ** [[file:BMI.org][BMI]]
-** [[file:Sitting-height.org][Sitting Height]]
+** [[file:Sitting-height.org][Sitting height]]
+** [[file:Leg-length.org][Leg length]]
 ** Circumferences
 *** [[file:Waist-circumference.org][Waist circumference]]
 *** [[file:Hip-circumference.org][Hip circumference]]

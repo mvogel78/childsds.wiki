@@ -6,14 +6,12 @@
 
 
 
-
 * America
 ** US
 | Reference                     | comments                           | pubmed link | childsds ref information | year |
 |-------------------------------+------------------------------------+-------------+--------------------------+------|
 | 2000 CDC Growth Charts        | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |             | [[file:CDC.org][cdc.ref]]                  |      |
 | Sharma waist, Waist-to-Height |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/26331767][26331767]]    | [[file:Sharma-2015.org][us.ref]]                   | 2015 |
-
 
 * Asia
 ** China
@@ -26,7 +24,6 @@
 |----------------------------------------------------------+-------------------------------------------------------------+-------------+--------------------------+------|
 | Reference table waist circumference of Japanese Children | waist circumference top iliac crest and max waist narrowing | [[https://www.ncbi.nlm.nih.gov/pubmed/17089087][17089087]]    | [[file:Japan.org][japanese.ref]]             | 2007 |
 * Europe
-
 ** Belgium
 | Reference           | comments                                | pubmed link | childsds ref information |
 |---------------------+-----------------------------------------+-------------+--------------------------|
@@ -41,18 +38,22 @@
 |                    |                                                                                      |             |                          |      |
 
 
-
 ** Nederlands
-| Reference              | comments    | pubmed link | childsds ref information | year |
-|------------------------+-------------+-------------+--------------------------+------|
-| 4th Dutch Growth Study | [[https://cran.r-project.org/package=AGD][AGD package]] |             | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]                  | 1997 |
-|                        |             |             |                          |      |
-Reference table from the Fourth Dutch Growth Study 1997
+| Reference              | comments                                                                                   | pubmed link | childsds ref information | year |
+|------------------------+--------------------------------------------------------------------------------------------+-------------+--------------------------+------|
+| 4th Dutch Growth Study | [[https://cran.r-project.org/package=AGD][AGD package]]                                                                                |             | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]                  | 1997 |
+| 3rd Dutch Growth Study | [[https://cran.r-project.org/package=AGD][AGD package]]                                                                                |             | [[file:Nederlands-3rd-Dutch-Growth-Study.org][nl3.ref]]                  | 1980 |
+| sitting height refs    | sitting height, leg length, sitting over height; Data also from the 4th Dutch Growth Study | [[https://www.ncbi.nlm.nih.gov/pubmed/15863466][15863466]]    |                          |      |
+
 ** Portugal
 | Reference                      | comments | pubmed link | childsds ref information |
 |--------------------------------+----------+-------------+--------------------------|
 | References from rural Portugal |          |             | [[file:Portugal.org][portug.ref]]               |
 
+** Turkey
+| Reference                      | comments | pubmed link | childsds ref information |
+|--------------------------------+----------+-------------+--------------------------|
+| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    |                          |
 
 ** UK
 | Reference | comments | pubmed link | childsds ref information |
