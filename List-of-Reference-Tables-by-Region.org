@@ -34,6 +34,9 @@
 |--------------------+--------------------------------------------------------------------------------------+-------------+--------------------------|
 | Kromeyer-Hauschild | + correction for gestational age (Voigt) and age 18-92.5 from the German Mikrozensus |             | [[file:Kromeyer-Hauschild.org][kro.ref]]                  |
 | KiGGS              | [[http://www.rki.de/DE/Content/Gesundheitsmonitoring/Gesundheitsberichterstattung/GBEDownloadsB/KiGGS_Referenzperzentile.html][KiGGS_Referenzperzentile]]                                                             |             | [[file:KiGGS.org][kiggs.ref]]                |
+| LIFE Child lipids  |                                                                                      | [[https://www.ncbi.nlm.nih.gov/pubmed/26948098][26948098]]    | [[file:LIFE-Child-lipids.org][lipids.ref]]               |
+| LIFE Child iron    |                                                                                      |             | [[file:LIFE-Child-iron.org][iron.ref]]                 |
+
 
 ** Portugal
 | Reference                      | comments | pubmed link | childsds ref information |

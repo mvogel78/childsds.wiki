@@ -1,0 +1,13 @@
+* Related Publications
+- Rieger, K., Vogel, M., Engel, C., Ceglarek, U., Thiery, J., Kratzsch, J., Harms, K., Glock, F., Hiemisch, A., Kiess, W., 2016. Reference intervals for iron-related blood parameters: results from a population-based cohort study (LIFE Child). LaboratoriumsMedizin 40, 31–41. doi:10.1515/labmed-2016-0019
+
+* Available Reference Tables
+| measurement                           | item | fitting distribution | min age | max age |
+|---------------------------------------+------+----------------------+---------+---------|
+| ferritin (ng/mL)                      | ferr | BCPE                 |       4 |   17.91 |
+| hemoglobin (mmol/l)                   | hgb  | BCPE                 |       4 |   17.91 |
+| reticulocytes (per 1000 erythrocytes) | ldl  | BCPE                 |       4 |   17.91 |
+| transferrin (g/l)                     | chol | BCPE                 |       4 |   17.91 |
+
+* R Object
+ - iron.ref

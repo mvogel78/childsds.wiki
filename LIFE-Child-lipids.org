@@ -1,0 +1,20 @@
+* Related Publications
+- Dathan-Stumpf, A., Vogel, M., Hiemisch, A., Thiery, J., Burkhardt, R., Kratzsch, J., Kiess, W., 2016a. Pediatric reference data of serum lipids and prevalence of dyslipidemia: Results from a population-based cohort in Germany. Clinical Biochemistry 49, 740–749. doi:10.1016/j.clinbiochem.2016.02.010
+- Dathan-Stumpf, A., Vogel, M., Rieger, K., Thiery, J., Hiemisch, A., Kiess, W., 2016b. Serum lipid levels were related to socio-demographic characteristics in a German population-based child cohort. Acta Paediatr 105, e360–e367. doi:10.1111/apa.13438
+  
+
+* Available Reference Tables
+| measurement                | item | fitting distribution | min age | max age |
+|----------------------------+------+----------------------+---------+---------|
+| HDL Cholesterol (mmol/l)   | hdl  | BCPE                 |    0.16 |   17.91 |
+| LDL Cholesterol (mmol/l)   | ldl  | BCPE                 |    0.16 |   17.91 |
+| total Cholesterol (mmol/l) | chol | BCPE                 |    0.16 |   17.91 |
+| triglycerides (mmol/l)     | trig | BCPE                 |    0.16 |   17.91 |
+| apolipoprotein A1 (g/l)    | apoA | BCPE                 |    0.16 |   17.91 |
+| apolipoprotein B (g/l)     | apoB | BCPE                 |    0.16 |   17.91 |
+
+
+
+
+* R Object
+ - lipids.ref
