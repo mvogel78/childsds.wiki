@@ -1,18 +1,18 @@
 | ref object  | item       | region        | min age | max age | year | comment                    |
 |-------------+------------+---------------+---------+---------+------+----------------------------|
-| [[file:Flandern.org][belgium.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 |      |                            |
-| [[file:CDC.org][cdc.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       0 |       3 |      |                            |
-| [[file:CDC.org][cdc.ref]]     | weight2_10 | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       2 |      20 |      |                            |
+| [[file:Flandern.org][belgium.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 |      | Belgium (Flandern)         |
+| [[file:CDC.org][cdc.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       0 |       3 |      | US                         |
+| [[file:CDC.org][cdc.ref]]     | weight2_10 | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       2 |      20 |      | US                         |
 | [[file:Italy.org][italian.ref]] | weight_N   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 | 2006 | North Italy                |
 | [[file:Italy.org][italian.ref]] | weight_S   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 | 2006 | South Italy                |
-| [[file:Italy.org][italian.ref]] | weightall  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 | 2006 |                            |
-| [[KiGGS.org][kiggs.ref]]   | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      |                            |
-| [[file:Kromeyer-Hauschild.org][kro.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      92 |      |                            |
-| [[Portugal.org][portug.ref]]  | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       7 |      17 |      |                            |
-| [[file:UK_WHO.org][ukwho.ref]]   | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    -0.3 |      20 |      |                            |
-| [[file:WHO.org][who.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |      |                            |
-| [[file:WHO-2007.org][who2007.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       5 |      19 | 2007 |                            |
-| [[file:China-Zong-2013.org][zong13.ref]]  | weight     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 | 2013 |                            |
+| [[file:Italy.org][italian.ref]] | weightall  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 | 2006 | Italy                      |
+| [[KiGGS.org][kiggs.ref]]   | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      | Germany                    |
+| [[file:Kromeyer-Hauschild.org][kro.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      92 |      | Germany                    |
+| [[Portugal.org][portug.ref]]  | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       7 |      17 |      | Portugal                   |
+| [[file:UK_WHO.org][ukwho.ref]]   | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    -0.3 |      20 |      | UK/International           |
+| [[file:WHO.org][who.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |      | International              |
+| [[file:WHO-2007.org][who2007.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       5 |      19 | 2007 | International              |
+| [[file:China-Zong-2013.org][zong13.ref]]  | weight     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 | 2013 | China                      |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightN    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 | 1997 | Nederlands Dutch origin    |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightT    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Turkish origin  |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightM    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Moroccon origin |

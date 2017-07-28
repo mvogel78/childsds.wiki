@@ -3,8 +3,8 @@
 * Available Reference Tables
 | measurement                               | item    | fitting distribution | min age | max age |
 |-------------------------------------------+---------+----------------------+---------+---------|
-| waist circumference (max waist narrowing) | wc1_ino | BCCG                 |       6 |      18 |
-| waist circumference (top iliac crest)     | wc2_ino | BCCG                 |       6 |      18 |
+| [[file:Waist-circumference.org][waist circumference]] (max waist narrowing) | wc1_ino | BCCG                 |       6 |      18 |
+| [[file:Waist-circumference.org][waist circumference]] (top iliac crest)     | wc2_ino | BCCG                 |       6 |      18 |
 
 
 * R object

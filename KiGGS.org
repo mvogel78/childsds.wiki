@@ -7,20 +7,20 @@
 | measurement           | item         | fitting distribution | min age | max age |
 |-----------------------+--------------+----------------------+---------+---------|
 | [[file:BMI.org][BMI]]                   | BMI          | BCCG                 |    0.33 |      18 |
-| Height                | height       | BCCG                 |    0.33 |      18 |
-| Weight                | weight       | BCCG                 |    0.33 |      18 |
-| Head circumference    | hc           | BCCG                 |    0.33 |      18 |
+| [[file:Height.org][Height]]                | height       | BCCG                 |    0.33 |      18 |
+| [[file:Weight.org][Weight]]                | weight       | BCCG                 |    0.33 |      18 |
+| [[file:Head-circumference.org][Head circumference]]    | hc           | BCCG                 |    0.33 |      18 |
 |-----------------------+--------------+----------------------+---------+---------|
-| Waist circumference   | waist        | BCCG                 |      11 |      18 |
-| Hip circumference     | hip          | BCCG                 |      11 |      18 |
-| Waist-to-Hip ratio    | whr          | BCCG                 |      11 |      18 |
-| Waist-to-Height ratio | whtr         | BCCG                 |      11 |      18 |
+| [[file:Waist-circumference.org][Waist circumference]]   | waist        | BCCG                 |      11 |      18 |
+| [[file:Hip-circumference.org][Hip circumference]]     | hip          | BCCG                 |      11 |      18 |
+| [[file:Waist-to-hip-ratio.org][Waist-to-Hip ratio]]    | whr          | BCCG                 |      11 |      18 |
+| [[file:Waist-to-height-ratio.org][Waist-to-Height ratio]] | whtr         | BCCG                 |      11 |      18 |
 |-----------------------+--------------+----------------------+---------+---------|
-| Skinfold triceps      | sftriceps    | BCCG                 |    0.33 |      18 |
-| Skinfold subscapular  | sf_subscap   | BCCG                 |    0.33 |      18 |
-| Skinfold sum          | skinfold_sum | BCCG                 |    0.33 |      18 |
+| [[file:Skinfolds.org][Skinfold triceps]]      | sftriceps    | BCCG                 |    0.33 |      18 |
+| [[file:Skinfolds.org][Skinfold subscapular]]  | sf_subscap   | BCCG                 |    0.33 |      18 |
+| [[file:Skinfolds.org][Skinfold sum]]          | skinfold_sum | BCCG                 |    0.33 |      18 |
 |-----------------------+--------------+----------------------+---------+---------|
-| Body fat              | bodyfat      | BCCG                 |       8 |      18 |
+| [[file:Body-fat.org][Body fat]]              | bodyfat      | BCCG                 |       8 |      18 |
 |-----------------------+--------------+----------------------+---------+---------|
 
 * R Object

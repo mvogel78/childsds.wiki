@@ -5,10 +5,9 @@
 
 | measurement           | item  | fitting distribution | min age | max age |
 |-----------------------+-------+----------------------+---------+---------|
-| Waist circumference   | waist | BCCG                 |       5 |      19 |
-| Waist-to-Height ratio | whtr  | BCCG                 |       5 |      19 |
+| [[file:Waist-circumference.org][Waist circumference]]   | waist | BCCG                 |       5 |      19 |
+| [[file:Waist-to-height-ratio.org][Waist-to-Height ratio]] | whtr  | BCCG                 |       5 |      19 |
 |-----------------------+-------+----------------------+---------+---------|
-
 
 
 * R Object

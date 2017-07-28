@@ -9,11 +9,11 @@
 
 | measurement         | item   | fitting distribution | min age | max age |
 |---------------------+--------+----------------------+---------+---------|
-| BMI                 | bmi    | BCCG                 |       0 |    92.5 |
-| Height              | height | BCCG                 |    -0.3 |    92.5 |
-| Weight              | weight | BCCG                 |    -0.3 |    92.5 |
+| [[file:BMI.org][BMI]]                 | bmi    | BCCG                 |       0 |    92.5 |
+| [[file:Height.org][Height]]              | height | BCCG                 |    -0.3 |    92.5 |
+| [[file:Weight.org][Weight]]              | weight | BCCG                 |    -0.3 |    92.5 |
 |---------------------+--------+----------------------+---------+---------|
-| Waist circumference | waist  | BCCG                 |      11 |      18 |
+| [[file:Waist-circumference.org][Waist circumference]] | waist  | BCCG                 |      11 |      18 |
 |---------------------+--------+----------------------+---------+---------|
 
 

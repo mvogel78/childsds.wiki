@@ -1,5 +1,12 @@
-| ref object | item | region | min age | max age | year | comments                   |
-|------------+------+--------+---------+---------+------+----------------------------|
-| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | wstN | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      21 | 1997 | Nederlands Dutch origin    |
-| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | wstT | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      20 | 1997 | Nederlands Turkish origin  |
-| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | wstM | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      20 | 1997 | Nederlands Moroccan origin |
+| ref object | item    | region  | min age | max age | year | comments                    |
+|------------+---------+---------+---------+---------+------+-----------------------------|
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | wstN    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  |       0 |      21 | 1997 | Nederlands Dutch origin     |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | wstT    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  |       0 |      20 | 1997 | Nederlands Turkish origin   |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | wstM    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  |       0 |      20 | 1997 | Nederlands Moroccan origin  |
+| [[file:Sitting-height.org][us.ref]]     | waist   | [[file:List-of-Reference-Tables-by-Region.org#america][America]] |       5 |      19 |      | US                          |
+| [[file:Japan.org][japan.ref]]  | wc1_ino | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]    |       6 |      18 | 2007 | Japan (max waist narrowing) |
+| [[file:Japan.org][japan.ref]]  | wc2_ino | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]    |       6 |      18 | 2007 | Japan (top iliac crest)     |
+| [[file:Kromeyer-Hauschild.org][kro.ref]]    | waist   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  |      11 |      18 |      | Germany                     |
+| [[file:KiGGS.org][kiggs.ref]]  | waist   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |      11 |      18 |      | Germany                     |
+
+

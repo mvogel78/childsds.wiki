@@ -8,18 +8,18 @@
 
 | measurement          | item      | fitting distribution | min age | maxage |
 |----------------------+-----------+----------------------+---------+--------|
-| BMI                  | bmi       | BCCG                 |       0 |      5 |
-| Height               | height    | BCCG                 |       0 |      5 |
-| Weight               | weight    | BCCG                 |       0 |      5 |
-| Head circumference   | hc        | BCCG                 |       0 |      5 |
+| [[file:BMI.org][BMI]]                  | bmi       | BCCG                 |       0 |      5 |
+| [[file:Height.org][Height]]               | height    | BCCG                 |       0 |      5 |
+| [[file:Weight.org][Weight]]               | weight    | BCCG                 |       0 |      5 |
+| [[file:Head-circumference.org][Head circumference]]   | hc        | BCCG                 |       0 |      5 |
 |----------------------+-----------+----------------------+---------+--------|
-| Weight for Length    | wfl       | BCCG                 |    65cm |  120cm |
-| Weight for Length    | wfl2      | BCCG                 |    45cm |  110cm |
+| [[file:Weight-for-length.org][Weight for Length]]    | wfl       | BCCG                 |    65cm |  120cm |
+| [[file:Weight-for-length.org][Weight for Length]]    | wfl2      | BCCG                 |    45cm |  110cm |
 |----------------------+-----------+----------------------+---------+--------|
-| skinfold subscapular | sfsubscap | BCCG                 |    0.25 |      5 |
-| skinfold triceps     | sftriceps | BCCG                 |    0.25 |      5 |
+| [[file:Skinfolds.org][skinfold subscapular]] | sfsubscap | BCCG                 |    0.25 |      5 |
+| [[file:Skinfolds.org][skinfold triceps]]     | sftriceps | BCCG                 |    0.25 |      5 |
 |----------------------+-----------+----------------------+---------+--------|
-| armcircumference     | armc      | BCCG                 |    0.25 |      5 |
+| [[file:Arm-circumference.org][arm circumference]]    | armc      | BCCG                 |    0.25 |      5 |
 
 * R Object
 

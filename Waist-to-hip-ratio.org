@@ -3,3 +3,4 @@
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | whrN | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      21 | 1997 | Nederlands Dutch origin    |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | whrT | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      20 | 1997 | Nederlands Turkish origin  |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | whrM | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      20 | 1997 | Nederlands Moroccan origin |
+| [[file:KiGGS.org][kiggs.ref]]  | whr  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |      11 |      18 |      | Germany                    |

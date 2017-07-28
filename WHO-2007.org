@@ -6,9 +6,9 @@
 
 | measurement | item   | fitting distribution | min age | max age |
 |-------------+--------+----------------------+---------+---------|
-| BMI         | BMI    | BCPE                 |  5.0833 |      19 |
-| Height      | height | BCPE                 |  5.0833 |      19 |
-| Weight      | weight | BCPE                 |  5.0833 |      10 |
+| [[file:BMI.org][BMI]]         | BMI    | BCPE                 |  5.0833 |      19 |
+| [[file:Height.org][Height]]      | height | BCPE                 |  5.0833 |      19 |
+| [[file:Weight.org][Weight]]      | weight | BCPE                 |  5.0833 |      10 |
 |-------------+--------+----------------------+---------+---------|
 
 * R Object

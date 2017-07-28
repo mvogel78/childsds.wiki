@@ -1,0 +1,18 @@
+* subscapular
+| ref object | item       | region        | min age | max age | year | comments |
+|------------+------------+---------------+---------+---------+------+----------|
+| [[file:WHO.org][who.ref]]    | sfsubscap  | [[file:List-of-Reference-Tables-by-Region.org#international][international]] |    0.25 |       5 |      |          |
+| [[file:KiGGS.org][kiggs.ref]]  | sf_subscap | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      | Germany  |
+
+
+
+* triceps
+| ref object | item      | region        | min age | max age | year | comments |
+|------------+-----------+---------------+---------+---------+------+----------|
+| [[file:WHO.org][who.ref]]    | sftriceps | [[file:List-of-Reference-Tables-by-Region.org#international][international]] |    0.25 |       5 |      |          |
+| [[file:KiGGS.org][kiggs.ref]]  | sftriceps | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      | Germany  |
+
+* sum
+| ref object | item         | region | min age | max age | year | comments |
+|------------+--------------+--------+---------+---------+------+----------|
+| [[file:KiGGS.org][kiggs.ref]]  | skinfold_sum | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |    0.33 |      18 |      | Germany  |

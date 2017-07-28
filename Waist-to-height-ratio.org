@@ -1,0 +1,5 @@
+| ref object | item | region  | min age | max age | year | comments |
+|------------+------+---------+---------+---------+------+----------|
+| [[file:Sitting-height.org][us.ref]]     | whtr | [[file:List-of-Reference-Tables-by-Region.org#America][America]] |       5 |      19 |      | US       |
+| [[file:KiGGS.org][kiggs.ref]]  | whtr | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  |      11 |      18 |      | Germany  |
+

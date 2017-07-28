@@ -8,15 +8,15 @@
 | measurement         | item       | fitting distribution | min age | max age |
 |---------------------+------------+----------------------+---------+---------|
 | [[file:BMI.org][BMI]]                 | bmi        | BCCG                 |       2 |      20 |
-| Height 0-3 years    | height0_3  | BCCG                 |       0 |       3 |
-| Weight 0-3 years    | weight     | BCCG                 |       0 |       3 |
-| Height 2-20 years   | height2_20 | BCCG                 |       2 |      20 |
-| Weight 2-20 years   | weight2_20 | BCCG                 |       2 |      20 |
+| [[file:Height.org][Height 0-3 years]]    | height0_3  | BCCG                 |       0 |       3 |
+| [[file:Weight.org][Weight 0-3 years]]    | weight     | BCCG                 |       0 |       3 |
+| [[file:Height.org][Height 2-20 years]]   | height2_20 | BCCG                 |       2 |      20 |
+| [[file:Weight.org][Weight 2-20 years]]   | weight2_20 | BCCG                 |       2 |      20 |
 |---------------------+------------+----------------------+---------+---------|
-| Weight for length 1 | wfl        | BCCG                 |    45cm | 103.5cm |
-| Weight for length 2 | wfl2       | BCCG                 |    77cm | 121.5cm |
+| [[file:Weight-for-length.org][Weight for length 1]] | wfl        | BCCG                 |    45cm | 103.5cm |
+| [[file:Weight-for-length.org][Weight for length 2]] | wfl2       | BCCG                 |    77cm | 121.5cm |
 |---------------------+------------+----------------------+---------+---------|
-| Head circumference  | hc         | BCCG                 |       0 |       3 |
+| [[file:Head-circumference.org][Head circumference]]  | hc         | BCCG                 |       0 |       3 |
 |---------------------+------------+----------------------+---------+---------|
 
 * R Object

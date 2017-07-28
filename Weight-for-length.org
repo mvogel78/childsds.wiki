@@ -1,0 +1,6 @@
+| ref object | item | region        | min length | max length | year | comments      |
+|------------+------+---------------+------------+------------+------+---------------|
+| [[file:WHO.org][who.ref]]    | wfl  | [[file:List-of-Reference-Tables-by-Region.org#international][international]] | 45cm       | 110cm      |      | International |
+| [[file:WHO.org][who.ref]]    | wfl2 | [[file:List-of-Reference-Tables-by-Region.org#international][international]] | 65cm       | 120cm      |      | International |
+| [[file:CDC.org][cdc.ref]]    | wfl  | [[file:List-of-Reference-Tables-by-Region.org#international][international]] | 45cm       | 103.5cm    |      | US            |
+| [[file:CDC.org][cdc.ref]]    | wfl2 | [[file:List-of-Reference-Tables-by-Region.org#international][international]] | 65cm       | 121.5cm    |      | US            |
