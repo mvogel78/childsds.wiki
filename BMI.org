@@ -1,13 +1,13 @@
 | ref object  | item | region           | min age | max age | year |
 |-------------+------+------------------+---------+---------+------|
-| [[Portugal.org][portug.ref]]  | bmi  | [[file:List-of-References-by-Region.org#Portugal][Portugal]]         |       7 |      17 |      |
-| [[KiGGS.org][kiggs.ref]]   | bmi  | [[file:List-of-References-by-Region.org#Germany][Germany]]          |    0.33 |      18 |      |
-| [[file:Kromeyer-Hauschild.org][kro.ref]]     | bmi  | [[file:List-of-References-by-Region.org#Germany][Germany]]          |       0 |      92 |      |
-| [[file:UK_WHO.org][ukwho.ref]]   | bmi  | [[file:List-of-References-by-Region.org#UK][UK]]               |    0.04 |      20 |      |
-| [[file:CDC.org][cdc.ref]]     | bmi  | [[file:List-of-References-by-Region.org#US][US]]               |       2 |      10 |      |
-| [[file:Flandern.org][belgium.ref]] | bmi  | [[file:List-of-References-by-Region.org#Belgium][Belgium/Flandern]] |       2 |      21 |      |
-| [[file:WHO.org][who.ref]]     | bmi  | [[file:List-of-References-by-Region.org#International][International]]    |       0 |       5 |      |
-| [[file:WHO-2007.org][who2007.ref]] | bmi  | [[file:List-of-References-by-Region.org#International][International]]    |       5 |      19 | 2007 |
-| [[file:China-Zong-2013.org][zong13.ref]]  | bmi  | [[file:List-of-References-by-Region.org][Asia]]             |       0 |         |   18 |
+| [[Portugal.org][portug.ref]]  | bmi  | [[file:List-of-Reference-Tables-by-Region.org#Portugal][Portugal]]       |       7 |      17 |      |
+| [[KiGGS.org][kiggs.ref]]   | bmi  | [[file:List-of-Reference-Tables-by-Region.org#Germany][Germany]]          |    0.33 |      18 |      |
+| [[file:Kromeyer-Hauschild.org][kro.ref]]     | bmi  | [[file:List-of-Reference-Tables-by-Region.org#Germany][Germany]]          |       0 |      92 |      |
+| [[file:UK_WHO.org][ukwho.ref]]   | bmi  | [[file:List-of-Reference-Tables-by-Region.org#UK][UK]]               |    0.04 |      20 |      |
+| [[file:CDC.org][cdc.ref]]     | bmi  | [[file:List-of-Reference-Tables-by-Region.org#US][US]]               |       2 |      10 |      |
+| [[file:Flandern.org][belgium.ref]] | bmi  | [[file:List-of-Reference-Tables-by-Region.org#Belgium][Belgium/Flandern]] |       2 |      21 |      |
+| [[file:WHO.org][who.ref]]     | bmi  | [[file:List-of-Reference-Tables-by-Region.org#International][International]]    |       0 |       5 |      |
+| [[file:WHO-2007.org][who2007.ref]] | bmi  | [[file:List-of-Reference-Tables-by-Region.org#International][International]]    |       5 |      19 | 2007 |
+| [[file:China-Zong-2013.org][zong13.ref]]  | bmi  | [[file:List-of-Reference-Tables-by-Region.org][Asia]]             |       0 |         |   18 |
 
 
