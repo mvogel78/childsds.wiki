@@ -23,6 +23,11 @@
 | Reference                                                | comments                                                    | pubmed link | childsds ref information | year |
 |----------------------------------------------------------+-------------------------------------------------------------+-------------+--------------------------+------|
 | Reference table waist circumference of Japanese Children | waist circumference top iliac crest and max waist narrowing | [[https://www.ncbi.nlm.nih.gov/pubmed/17089087][17089087]]    | [[file:Japan.org][japanese.ref]]             | 2007 |
+** Turkey
+| Reference                      | comments | pubmed link | childsds ref information |
+|--------------------------------+----------+-------------+--------------------------|
+| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    |                          |
+
 * Europe
 ** Belgium
 | Reference           | comments                                | pubmed link | childsds ref information |
