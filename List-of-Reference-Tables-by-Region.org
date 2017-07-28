@@ -17,17 +17,20 @@
 
 * Asia
 ** China
-| Reference                               | comments | pubmed link | childsds ref information | year |
-|-----------------------------------------+----------+-------------+--------------------------+------|
-| Reference values Urban Chinese Children |          | [[https://www.ncbi.nlm.nih.gov/pubmed/23527219][23527219]]    | [[file:China-Zong-2013.org][zong13.ref]]               | 2013 |
+| Reference                               | comments                                | pubmed link | childsds ref information | year |
+|-----------------------------------------+-----------------------------------------+-------------+--------------------------+------|
+| Reference values Urban Chinese Children | BMI, height, weight, head circumference | [[https://www.ncbi.nlm.nih.gov/pubmed/23527219][23527219]]    | [[file:China-Zong-2013.org][zong13.ref]]               | 2013 |
 
-
+** Japan
+| Reference                                                | comments                                                    | pubmed link | childsds ref information | year |
+|----------------------------------------------------------+-------------------------------------------------------------+-------------+--------------------------+------|
+| Reference table waist circumference of Japanese Children | waist circumference top iliac crest and max waist narrowing | [[https://www.ncbi.nlm.nih.gov/pubmed/17089087][17089087]]    | [[file:Japan.org][japanese.ref]]             | 2007 |
 * Europe
 
 ** Belgium
-| Reference           | comments | pubmed link | childsds ref information |
-|---------------------+----------+-------------+--------------------------|
-| Flandern references |          | [[https://www.ncbi.nlm.nih.gov/pubmed/19919503][19919503]]    | [[file:Flandern.org][belgium.ref]]              |
+| Reference           | comments                                | pubmed link | childsds ref information |
+|---------------------+-----------------------------------------+-------------+--------------------------|
+| Flandern reference table | BMI, height, weight, head circumference | [[https://www.ncbi.nlm.nih.gov/pubmed/19919503][19919503]]    | [[file:Flandern.org][belgium.ref]]              |
 ** Germany
 | Reference          | comments                                                                             | pubmed link | childsds ref information | year |
 |--------------------+--------------------------------------------------------------------------------------+-------------+--------------------------+------|
@@ -39,6 +42,12 @@
 
 
 
+** Nederlands
+| Reference              | comments    | pubmed link | childsds ref information | year |
+|------------------------+-------------+-------------+--------------------------+------|
+| 4th Dutch Growth Study | [[https://cran.r-project.org/package=AGD][AGD package]] |             | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]                  | 1997 |
+|                        |             |             |                          |      |
+Reference table from the Fourth Dutch Growth Study 1997
 ** Portugal
 | Reference                      | comments | pubmed link | childsds ref information |
 |--------------------------------+----------+-------------+--------------------------|

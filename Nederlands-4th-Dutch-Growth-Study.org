@@ -1,0 +1,43 @@
+* Related Publications
+- Fredriks, A.M., Buuren, S. van, Heel, W.J.M. van, Dijkman-Neerincx, R.H.M., Verloove-Vanhorick, S.P., Wit, J.M., 2005. Nationwide age references for sitting height, leg length, and sitting height/height ratio, and their diagnostic value for disproportionate growth disorders. Archives of Disease in Childhood 90, 807–812. doi:10.1136/adc.2004.050799
+- Fredriks, A.M., van Buuren, S., Jeurissen, S.E.R., Dekker, F.W., Verloove-Vanhorick, S.P., Wit, J.M., 2004. Height, weight, body mass index and pubertal development references for children of Moroccan origin in The Netherlands. Acta Paediatr. 93, 817–824.
+- Fredriks, A.M., van Buuren, S., Jeurissen, S.E.R., Dekker, F.W., Verloove-Vanhorick, S.P., Wit, J.M., 2003. Height, weight, body mass index and pubertal development reference values for children of Turkish origin in the Netherlands. Eur. J. Pediatr. 162, 788–793. doi:10.1007/s00431-003-1292-x
+- Fredriks, A.M, van Buuren, S., Burgmeijer, R.J., Meulmeester JF, Beuker, R.J., Brugman, E., Roede, M.J., Verloove-Vanhorick, S.P., Wit, J.M. (2000) Continuing positive secular growth change in The Netherlands 1955-1997. Pediatric Research, 47, 316-323.
+
+* Available References
+| measurement                                      | item    | fitting distribution | min age | maxage |
+|--------------------------------------------------+---------+----------------------+---------+--------|
+| [[file:BMI.org][BMI]] (Dutch origin)                               | bmiN    | BCCG                 |       0 |     21 |
+| [[file:BMI.org][BMI]] (Turkish origin)                             | bmiT    | BCCG                 |       0 |     20 |
+| [[file:BMI.org][BMI]] (Moroccan origin)                            | bmiM    | BCCG                 |       0 |     20 |
+| [[file:Height.org][height]] (Dutch origin)                            | heightN | BCCG                 |       0 |     21 |
+| [[file:Height.org][height]] (Turkish origin)                          | heightT | BCCG                 |       0 |     20 |
+| [[file:Height.org][height]] (Moroccan origin)                         | heightM | BCCG                 |       0 |     20 |
+| [[file:Weight.org][weight]] (Dutch origin)                            | weightN | BCCG                 |       0 |     21 |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][weight]] (Turkish origin)                          | weightT | BCCG                 |       0 |     20 |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][weight]] (Moroccan origin)                         | weightM | BCCG                 |       0 |     20 |
+|--------------------------------------------------+---------+----------------------+---------+--------|
+| [[file:Sitting-height.org][sitting height]] (Dutch origin)                    | sitN    | BCCG                 |       0 |     21 |
+| [[file:Sitting-height.org][sitting height]] (Turkish origin)                  | sitT    | BCCG                 |       0 |     20 |
+| [[file:Sitting-height.org][sitting height]] (Moroccon origin)                 | sitM    | BCCG                 |       0 |     20 |
+| [[file:Sitting-height-to-height-ratio.org][sitting height to height ratio]] (Dutch origin)    | shhN    | BCCG                 |       0 |     21 |
+| [[file:Sitting-height-to-height-ratio.org][sitting height to height ratio]] (Turkish origin)  | shhT    | BCCG                 |       0 |     20 |
+| [[file:Sitting-height-to-height-ratio.org][sitting height to height ratio]] (Moroccan origin) | shhM    | BCCG                 |       0 |     20 |
+|--------------------------------------------------+---------+----------------------+---------+--------|
+| [[file:Waist-circumference.org][waist circumference]] (Dutch origin)               | wstN    | BCCG                 |       0 |     21 |
+| [[file:Waist-circumference.org][waist circumference]] (Turkish origin)             | wstT    | BCCG                 |       0 |     20 |
+| [[file:Waist-circumference.org][waist circumference]] (Moroccan origin)            | wstM    | BCCG                 |       0 |     20 |
+| [[file:Hip-circumference.org][hip circumference]] (Dutch origin)                 | hipN    | BCCG                 |       0 |     21 |
+| [[file:Hip-circumference.org][hip circumference]] (Turkish origin)               | hipT    | BCCG                 |       0 |     20 |
+| [[file:Hip-circumference.org][hip circumference]] (Moroccan origin)              | hipM    | BCCG                 |       0 |     20 |
+| [[file:Waist-to-hip-ratio.org][waist-to-hip ratio]] (Dutch origin)                | whrN    | BCCG                 |       0 |     21 |
+| [[file:Waist-to-hip-ratio.org][waist-to-hip ratio]] (Turkish origin)              | whrT    | BCCG                 |       0 |     20 |
+| [[file:Waist-to-hip-ratio.org][waist-to-hip ratio]] (Moroccan origin)             | whrM    | BCCG                 |       0 |     20 |
+|--------------------------------------------------+---------+----------------------+---------+--------|
+| [[file:Head-circumference.org][head circumference]] (Dutch origin)                | hcN     | BCCG                 |       0 |     21 |
+| [[file:Head-circumference.org][head circumference]] (Turkish origin)              | hcT     | BCCG                 |       0 |     20 |
+| [[file:Head-circumference.org][head circumference]] (Moroccan origin)             | hcM     | BCCG                 |       0 |     20 |
+|--------------------------------------------------+---------+----------------------+---------+--------|
+
+* R object
+ - nl4.ref

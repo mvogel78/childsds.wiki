@@ -1,0 +1,11 @@
+* Related Publications
+- Inokuchi, M., Matsuo, N., Anzo, M., Takayama, J. I. & Hasegawa, T. Age-dependent percentile for waist circumference for Japanese children based on the 1992–1994 cross-sectional national survey data. Eur J Pediatr 166, 655–661 (2007)
+* Available Reference Tables
+| measurement                               | item    | fitting distribution | min age | max age |
+|-------------------------------------------+---------+----------------------+---------+---------|
+| waist circumference (max waist narrowing) | wc1_ino | BCCG                 |       6 |      18 |
+| waist circumference (top iliac crest)     | wc2_ino | BCCG                 |       6 |      18 |
+
+
+* R object
+- japanese.ref

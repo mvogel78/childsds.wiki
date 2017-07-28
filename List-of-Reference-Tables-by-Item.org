@@ -1,4 +1,14 @@
 * Antropometric
 ** [[file:BMI.org][BMI]]
 ** [[file:Height.org][Height]]
+** [[file:Weight.org][Weight]]
+** [[file:BMI.org][BMI]]
+** [[file:Sitting-height.org][Sitting Height]]
+** Circumferences
+*** [[file:Waist-circumference.org][Waist circumference]]
+*** [[file:Hip-circumference.org][Hip circumference]]
+*** [[file:Head-circumference.org][Head circumference]]
+** Ratios
+*** [[file:Sitting-height-to-height-ratio.org][Sitting height to height ratio]]
+*** [[file:Waist-to-hip-ratio.org][Waist-to-hip ratio]]
 * Laboratory

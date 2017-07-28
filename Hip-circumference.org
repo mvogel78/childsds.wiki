@@ -1,0 +1,5 @@
+| ref object | item | region | min age | max age | year | comments                   |
+|------------+------+--------+---------+---------+------+----------------------------|
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | hipN | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      21 | 1997 | Nederlands Dutch origin    |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | hipT | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      20 | 1997 | Nederlands Turkish origin  |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]    | hipM | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      20 | 1997 | Nederlands Moroccan origin |

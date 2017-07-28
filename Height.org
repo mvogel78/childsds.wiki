@@ -1,12 +1,19 @@
-| ref object  | item       | region        | min age | max age | year |
-|-------------+------------+---------------+---------+---------+------|
-| [[Portugal.org][portug.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       7 |      17 |      |
-| [[KiGGS.org][kiggs.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      |
-| [[file:Kromeyer-Hauschild.org][kro.ref]]     | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      92 |      |
-| [[file:UK_WHO.org][ukwho.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    -0.3 |      20 |      |
-| [[file:CDC.org][cdc.ref]]     | height0_3  | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       0 |       3 |      |
-| [[file:CDC.org][cdc.ref]]     | height2_10 | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       2 |      20 |      |
-| [[file:Flandern.org][belgium.ref]] | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 |      |
-| [[file:WHO.org][who.ref]]     | height     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |      |
-| [[file:WHO-2007.org][who2007.ref]] | height     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       5 |      19 | 2007 |
-| [[file:China-Zong-2013.org][zong13.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 | 2013 |
+| ref object  | item       | region        | min age | max age | year | comments                   |
+|-------------+------------+---------------+---------+---------+------+----------------------------|
+| [[file:CDC.org][cdc.ref]]     | height0_3  | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       0 |       3 |      | US                         |
+| [[file:CDC.org][cdc.ref]]     | height2_10 | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       2 |      20 |      | US                         |
+| [[file:China-Zong-2013.org][zong13.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 | 2013 | China                      |
+| [[Portugal.org][portug.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       7 |      17 |      | Portugal                   |
+| [[KiGGS.org][kiggs.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      | Germany                    |
+| [[file:Kromeyer-Hauschild.org][kro.ref]]     | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      92 |      | Germany                    |
+| [[file:UK_WHO.org][ukwho.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    -0.3 |      20 |      | UK/International           |
+| [[file:Flandern.org][belgium.ref]] | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 |      | Belgium (Flandern)         |
+| [[file:Italy.org][italian.ref]] | height_N   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 | 2006 | North Italy                |
+| [[file:Italy.org][italian.ref]] | height_S   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 | 2006 | South Italy                |
+| [[file:Italy.org][italian.ref]] | heightall  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 | 2006 | Italy                      |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | heightN    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 | 1997 | Nederlands Dutch origin    |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | heightT    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Turkish origin  |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | heightM    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Moroccon origin |
+| [[file:WHO.org][who.ref]]     | height     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |      | International              |
+| [[file:WHO-2007.org][who2007.ref]] | height     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       5 |      19 | 2007 | International              |
+
