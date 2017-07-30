@@ -1,0 +1,8 @@
+* Related Publications
+  - Isojima, T., Shimatsu, A., Yokoya, S., Chihara, K., Tanaka, T., Hizuka, N., Teramoto, A., Tatsumi, K., Tachibana, K., Katsumata, N., Horikawa, R., 2012. Standardized centile curves and reference intervals of serum insulin-like growth factor-I (IGF-I) levels in a normal Japanese population using the LMS method. Endocrine Journal 59, 771–780. doi:10.1507/endocrj.EJ12-0110
+* Available Reference Tables
+| measurement | item | fitting distribution | min age | max age |
+|-------------+------+----------------------+---------+---------|
+| [[file:IGF.org][IGF1]]        | igf1 | BCCG                 |       0 | 77      |
+* R Object
+  - japan_lab.ref

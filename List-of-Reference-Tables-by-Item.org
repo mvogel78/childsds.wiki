@@ -11,4 +11,12 @@
 ** Ratios
 *** [[file:Sitting-height-to-height-ratio.org][Sitting height to height ratio]]
 *** [[file:Waist-to-hip-ratio.org][Waist-to-hip ratio]]
+** [[file:Skinfolds.org][Skinfolds]]
 * Laboratory
+** [[file:IGF.org][IGF1]]
+** [[file:HDL.org][HDL]]
+** [[file:LDL.org][LDL]]
+** [[file:Total-cholesterol.org][Total Cholesterol]]
+** [[file:Triglycerides.org][triglycerides]]
+** [[file:Apolipoprotein-A1.org][Apolipoprotein A1]]
+** [[file:Apolipoprotein-B.org][Apolipoprotein B]]

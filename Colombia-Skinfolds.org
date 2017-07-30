@@ -1,0 +1,10 @@
+* Related Publications
+  - Ramírez-Vélez, R. et al. Triceps and Subscapular Skinfold Thickness Percentiles and Cut-Offs for Overweight and Obesity in a Population-Based Sample of Schoolchildren and Adolescents in Bogota, Colombia. Nutrients 8, (2016).
+* Available Reference Tables
+| measurement          | item         | fitting distribution | min age | max age |
+|----------------------+--------------+----------------------+---------+---------|
+| [[file:Skinfolds.org][Skinfold triceps]]     | sftriceps    | BCCG                 |       9 |      18 |
+| [[file:Skinfolds.org][Skinfold subscapular]] | sfsubscap    | BCCG                 |       9 |      18 |
+| [[file:Skinfolds.org][Skinfold sum]]         | sfsum_trisub | BCCG                 |       9 |      18 |
+* R Object
+  - colombia_sf.ref

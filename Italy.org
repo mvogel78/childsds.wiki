@@ -1,5 +1,19 @@
 * Related Publications
 - Cacciari E, Milani S, Balsamo A, Spada E, Bona G, Cavallo L, et al. Italian cross-sectional growth charts for height, weight and BMI (2 to 20 yr). J Endocrinol Invest. 2006 Jul 1;29(7):581-93.
 * Available Reference Tables
+
+| measurement  | item      | fitting distribution | min age | max age | year | comment     |
+|--------------+-----------+----------------------+---------+---------+------+-------------|
+| [[file:BMI.org][BMI]] North    | bmi_N     | BCCG                 |       2 |      20 | 2006 | North Italy |
+| [[file:BMI.org][BMI]] South    | bmi_S     | BCCG                 |       2 |      20 | 2006 | South Italy |
+| [[file:BMI.org][BMI]]          | bmiall    | BCCG                 |       2 |      20 | 2006 | Italy       |
+| [[file:Height.org][Height]] North | height_N  | BCCG                 |       2 |      20 | 2006 | North Italy |
+| [[file:Height.org][Height]] South | height_S  | BCCG                 |       2 |      20 | 2006 | South Italy |
+| [[file:Height.org][Height]]       | heightall | BCCG                 |       2 |      20 | 2006 | Italy       |
+| [[file:Weight.org][Weight]] North | weight_N  | BCCG                 |       2 |      20 | 2006 | North Italy |
+| [[file:Weight.org][Weight]] South | weight_S  | BCCG                 |       2 |      20 | 2006 | South Italy |
+| [[file:Weight.org][Weight]]       | weightall | BCCG                 |       2 |      20 | 2006 | Italy       |
+
+
 * R object
 - italian.ref

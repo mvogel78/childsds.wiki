@@ -5,8 +5,11 @@
 | WHO Growth Charts for School-aged children | [[http://www.scielosp.org/scielo.php?pid=S0042-96862007000900010&script=sci_arttext&tlng=pt][Development of a WHO growth reference for school-aged children and adolescents]] | [[https://www.ncbi.nlm.nih.gov/pubmed/18026621][18026621]]    | [[file:WHO-2007.org][who2007.ref]]              |
 
 
-
 * America
+** Colombia
+| Reference           | comments                 | pubmed link | childsds ref information | year |
+|---------------------+--------------------------+-------------+--------------------------+------|
+| Colombian Skinfolds | subscapular and tricepts | [[https://www.ncbi.nlm.nih.gov/pubmed/27669294][27669294]]    | [[file:Colombia-Skinfolds.org][colombia_sf.ref]]                         |      |
 ** US
 | Reference                     | comments                           | pubmed link | childsds ref information | year |
 |-------------------------------+------------------------------------+-------------+--------------------------+------|
@@ -23,6 +26,7 @@
 | Reference                                                | comments                                                    | pubmed link | childsds ref information | year |
 |----------------------------------------------------------+-------------------------------------------------------------+-------------+--------------------------+------|
 | Reference table waist circumference of Japanese Children | waist circumference top iliac crest and max waist narrowing | [[https://www.ncbi.nlm.nih.gov/pubmed/17089087][17089087]]    | [[file:Japan.org][japanese.ref]]             | 2007 |
+| Reference table igf1                                     | igf1 male/female age 0-77                                   | [[https://www.ncbi.nlm.nih.gov/pubmed/22673406][22673406]]    | [[file:Japan-Laboratory-Reference-Tables.org][japan_lab.ref]]            | 2012 |
 ** Turkey
 | Reference                      | comments | pubmed link | childsds ref information |
 |--------------------------------+----------+-------------+--------------------------|
@@ -42,8 +46,9 @@
 | LIFE Child lipids  |                                                                                      | [[https://www.ncbi.nlm.nih.gov/pubmed/26948098][26948098]]    | [[file:LIFE-Child-lipids.org][lipids.ref]]               | 2016 |
 | LIFE Child iron    |                                                                                      |             | [[file:LIFE-Child-iron.org][iron.ref]]                 | 2016 |
 |                    |                                                                                      |             |                          |      |
-
-
+** 
+** 
+** Italy
 ** Nederlands
 | Reference              | comments                                                                                   | pubmed link | childsds ref information | year |
 |------------------------+--------------------------------------------------------------------------------------------+-------------+--------------------------+------|

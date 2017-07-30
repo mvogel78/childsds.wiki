@@ -1,0 +1,4 @@
+| ref object | item | region | min age | max age | year | comments |
+|------------+------+--------+---------+---------+------+----------|
+| [[file:LIFE-Child-lipids.org][lipids.ref]] | hdl  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |    0.16 |      18 | 2016 | Germany  |
+
