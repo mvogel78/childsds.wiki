@@ -6,12 +6,12 @@
 * Available Reference Tables
 | measurement                | item | fitting distribution | min age | max age |
 |----------------------------+------+----------------------+---------+---------|
-| HDL Cholesterol (mmol/l)   | hdl  | BCPE                 |    0.16 |   17.91 |
-| LDL Cholesterol (mmol/l)   | ldl  | BCPE                 |    0.16 |   17.91 |
-| total Cholesterol (mmol/l) | chol | BCPE                 |    0.16 |   17.91 |
-| triglycerides (mmol/l)     | trig | BCPE                 |    0.16 |   17.91 |
-| apolipoprotein A1 (g/l)    | apoA | BCPE                 |    0.16 |   17.91 |
-| apolipoprotein B (g/l)     | apoB | BCPE                 |    0.16 |   17.91 |
+| [[file:HDL.org][HDL Cholesterol]] (mmol/l)   | hdl  | BCPE                 |    0.16 |   17.91 |
+| [[file:LDL.org][LDL Cholesterol]] (mmol/l)   | ldl  | BCPE                 |    0.16 |   17.91 |
+| [[file:Total-cholesterol.org][total Cholesterol]] (mmol/l) | chol | BCPE                 |    0.16 |   17.91 |
+| [[file:Triglycerides.org][triglycerides]] (mmol/l)     | trig | BCPE                 |    0.16 |   17.91 |
+| [[file:Apolipoprotein-A1.org][apolipoprotein]] A1 (g/l)    | apoA | BCPE                 |    0.16 |   17.91 |
+| [[file:Apolipoprotein-B.org][apolipoprotein]] B (g/l)     | apoB | BCPE                 |    0.16 |   17.91 |
 
 
 
