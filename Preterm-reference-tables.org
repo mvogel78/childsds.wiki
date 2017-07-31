@@ -1,0 +1,9 @@
+* Related Publications
+  - Olsen, I.E., Lawson, M.L., Ferguson, A.N., Cantrell, R., Grabich, S.C., Zemel, B.S., Clark, R.H., 2015. BMI Curves for Preterm Infants. PEDIATRICS 135, e572–e581. doi:10.1542/peds.2014-2777
+* Available Reference Tables
+| measurement | item | fitting distribution | min age             | max age             |
+|-------------+------+----------------------+---------------------+---------------------|
+| [[file:BMI.org][BMI]]         | BMI  | BCCG                 | 24 gestational week | 41 gestational week |
+
+* R Object
+  - preterm.ref

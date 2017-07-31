@@ -3,6 +3,7 @@
 |--------------------------------------------+--------------------------------------------------------------------------------+-------------+--------------------------|
 | WHO Child Growth Standards                 | [[http://www.who.int/childgrowth/publications/global_implementation.pdf][Worldwide implementation of the WHO Child Growth Standards]]                     | [[https://www.ncbi.nlm.nih.gov/pubmed/22717390][22717390]]    | [[file:WHO.org][who.ref]]                  |
 | WHO Growth Charts for School-aged children | [[http://www.scielosp.org/scielo.php?pid=S0042-96862007000900010&script=sci_arttext&tlng=pt][Development of a WHO growth reference for school-aged children and adolescents]] | [[https://www.ncbi.nlm.nih.gov/pubmed/18026621][18026621]]    | [[file:WHO-2007.org][who2007.ref]]              |
+| Reference Intervals IGF1                   | [[https://academic.oup.com/jcem/article-lookup/doi/10.1210/jc.2013-3059][Multicenter Study US, Canada, Europe]]                                           | [[https://www.ncbi.nlm.nih.gov/pubmed/24606072][24606072]]    | [[file:International-laboratory-reference-tables.org][international_lab.ref]]    |
 
 
 * America
@@ -11,10 +12,12 @@
 |---------------------+--------------------------+-------------+--------------------------+------|
 | Colombian Skinfolds | subscapular and tricepts | [[https://www.ncbi.nlm.nih.gov/pubmed/27669294][27669294]]    | [[file:Colombia-Skinfolds.org][colombia_sf.ref]]                         |      |
 ** US
-| Reference                     | comments                           | pubmed link | childsds ref information | year |
-|-------------------------------+------------------------------------+-------------+--------------------------+------|
-| 2000 CDC Growth Charts        | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |             | [[file:CDC.org][cdc.ref]]                  |      |
-| Sharma waist, Waist-to-Height |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/26331767][26331767]]    | [[file:Sharma-2015.org][us.ref]]                   | 2015 |
+| Reference                     | comments                           | pubmed link | childsds ref information |      year |
+|-------------------------------+------------------------------------+-------------+--------------------------+-----------|
+| 2000 CDC Growth Charts        | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |             | [[file:CDC.org][cdc.ref]]                  |           |
+| Sharma waist, Waist-to-Height |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/26331767][26331767]]    | [[file:Sharma-2015.org][us.ref]]                   |      2015 |
+| BMI Preterm                   |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/25687149][25687149]]    | [[file:Preterm-reference-tables.org][preterm.ref]]              | 1998-2006 |
+
 
 * Asia
 ** China
