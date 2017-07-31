@@ -14,6 +14,5 @@
 | [[file:Weight.org][Weight]] South | weight_S  | BCCG                 |       2 |      20 | 2006 | South Italy |
 | [[file:Weight.org][Weight]]       | weightall | BCCG                 |       2 |      20 | 2006 | Italy       |
 
-
 * R object
 - italian.ref

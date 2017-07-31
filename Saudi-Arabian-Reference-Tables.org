@@ -1,0 +1,13 @@
+* Related Publications
+- Mouzan, M. I. E., Salloum, A. A. A., Alqurashi, M. M., Herbish, A. S. A. & Omar, A. A. The LMS and Z scale growth reference for Saudi school-age children and adolescents. Saudi Journal of Gastroenterology 22, 331 (2016)
+* Available Reference Tables
+
+| measurement | item   | fitting distribution | min age | max age | year | comment |
+|-------------+--------+----------------------+---------+---------+------+---------|
+| [[file:BMI.org][BMI]]         | bmi    | BCCG                 |       5 |      18 | 2006 |         |
+| [[file:Height.org][Height]]      | height | BCCG                 |       5 |      18 | 2006 |         |
+| [[file:Weight.org][Weight]]      | weight | BCCG                 |       5 |      13 | 2006 |         |
+
+
+* R object
+- saudi.ref

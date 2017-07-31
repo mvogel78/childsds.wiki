@@ -13,6 +13,7 @@
 | [[file:WHO.org][who.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |      | International              |
 | [[file:WHO-2007.org][who2007.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       5 |      19 | 2007 | International              |
 | [[file:China-Zong-2013.org][zong13.ref]]  | weight     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 | 2013 | China                      |
+| [[file:Saudi-Arabian-Reference-Tables.org][saudi.ref]]   | weight     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       5 |      13 | 2016 | Saudi Arabia               |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightN    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 | 1997 | Nederlands Dutch origin    |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightT    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Turkish origin  |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightM    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Moroccon origin |
