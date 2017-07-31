@@ -13,7 +13,7 @@
 *** [[file:Waist-to-hip-ratio.org][Waist-to-hip ratio]]
 ** [[file:Skinfolds.org][Skinfolds]]
 * Laboratory
-** [[file:IGF.org][IGF1]]
+** [[file:IGF.org][IGF]]
 ** [[file:HDL.org][HDL]]
 ** [[file:LDL.org][LDL]]
 ** [[file:Total-cholesterol.org][Total Cholesterol]]

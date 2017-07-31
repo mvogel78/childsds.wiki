@@ -1,5 +1,8 @@
-| ref object            | item | region | min age | max age | year | comments           |
-|-----------------------+------+--------+---------+---------+------+--------------------|
-| [[file:Japan-Laboratory-Reference-Tables.org][japan_lab.ref]]         | igf1 | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]   |       0 |      77 | 2012 |                    |
-| [[file:International-laboratory-reference-tables.org][international_lab.ref]] | igf1 | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      94 | 2014 | US, Canada, Europe |
+| ref object            | item           | region | min age | max age | year | comments           |
+|-----------------------+----------------+--------+---------+---------+------+--------------------|
+| [[file:Japan-Laboratory-Reference-Tables.org][japan_lab.ref]]         | igf1           | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]   |       0 |      77 | 2012 |                    |
+| [[file:International-laboratory-reference-tables.org][international_lab.ref]] | igf1           | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      94 | 2014 | US, Canada, Europe |
+| [[file:International-laboratory-reference-tables.org][international_lab.ref]] | igf1           | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      94 | 2014 | US, Canada, Europe |
+| [[file:International-laboratory-reference-tables.org][international_lab.ref]] | igf_bp3        | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      90 | 2014 | US, Canada, Europe |
+| [[file:International-laboratory-reference-tables.org][international_lab.ref]] | igf1_bp3_ratio | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       0 |      90 | 2014 | US, Canada, Europe |
 

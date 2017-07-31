@@ -1,9 +1,12 @@
 * Related Publications
   - Bidlingmaier, M., Friedrich, N., Emeny, R.T., Spranger, J., Wolthers, O.D., Roswall, J., Körner, A., Obermayer-Pietsch, B., Hübener, C., Dahlgren, J., others, 2014. Reference intervals for insulin-like growth factor-1 (IGF-I) from birth to senescence: results from a multicenter study using a new automated chemiluminescence IGF-I immunoassay conforming to recent international recommendations. The Journal of Clinical Endocrinology & Metabolism 99, 1712–1721.
 * Available Reference Tables
-| measurement | item | fitting distribution | min age | max age |
-|-------------+------+----------------------+---------+---------|
-| [[file:IGF.org][IGF1]]        | igf1 | BCCG                 |       0 |      94 |
+| measurement    | item           | fitting distribution | min age | max age | comment       |
+|----------------+----------------+----------------------+---------+---------+---------------|
+| [[file:IGF.org][IGF1]]           | igf1           | BCCG                 |       0 |      94 | international |
+| [[file:IGF.org][IGF BP3]]        | igf_bp3        | BCCG                 |       0 |      90 | international |
+| [[file:IGF.org][IGF1 BP3 ratio]] | igf1_bp3_ratio | BCCG                 |       0 |      90 | international |
+
 
 * R Object
   - international_lab.ref
