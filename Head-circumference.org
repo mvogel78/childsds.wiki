@@ -8,5 +8,7 @@
 | [[file:China-Zong-2013.org][zong13.ref]]  | hc   | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 | 2013 | China                      |
 | [[file:Flandern.org][belgium.ref]] | hc   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Belgium (Flandern)         |
 | [[file:KiGGS.org][kiggs.ref]]   | hc   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      | Germany                    |
+| [[file:Ethiopian-reference-tables.org][ethiop.ref]]  | hc   | [[file:List-of-Reference-Tables-by-Region.org#africa][Africa]]        |       0 |       2 | 2015 | Ethiopian                  |
+
 
 

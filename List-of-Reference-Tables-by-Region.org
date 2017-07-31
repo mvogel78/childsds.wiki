@@ -5,6 +5,11 @@
 | WHO Growth Charts for School-aged children | [[http://www.scielosp.org/scielo.php?pid=S0042-96862007000900010&script=sci_arttext&tlng=pt][Development of a WHO growth reference for school-aged children and adolescents]] | [[https://www.ncbi.nlm.nih.gov/pubmed/18026621][18026621]]    | [[file:WHO-2007.org][who2007.ref]]              |
 | Reference Intervals IGF1                   | [[https://academic.oup.com/jcem/article-lookup/doi/10.1210/jc.2013-3059][Multicenter Study US, Canada, Europe]]                                           | [[https://www.ncbi.nlm.nih.gov/pubmed/24606072][24606072]]    | [[file:International-laboratory-reference-tables.org][international_lab.ref]]    |
 
+* Africa
+** Ethiopia
+| Reference                             | comments | pubmed link | childsds ref information |
+|---------------------------------------+----------+-------------+--------------------------|
+| Head circumference Ethiopian Children |          | [[https://www.ncbi.nlm.nih.gov/pubmed/26342781][26342781]]    | ethiop.ref               |
 
 * America
 ** Colombia

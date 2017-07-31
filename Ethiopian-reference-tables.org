@@ -1,0 +1,9 @@
+* Related Publications
+ - Amare, E.B., Idsøe, M., Wiksnes, M., Moss, T., Roelants, M., Shimelis, D., Júlíusson, P.B., Kiserud, T., Wester, K., 2015. Reference Ranges for Head Circumference in Ethiopian Children 0–2 Years of Age. World Neurosurgery 84, 1566–1571.e2. doi:10.1016/j.wneu.2015.08.045
+ - Eriksen, A.A., Johnsen, J.S., Tennøe, A.H., Tirsit, A., Laeke, T., Amare, E.B., Wester, K., 2016. Implementing Routine Head Circumference Measurements in Addis Ababa, Ethiopia: Means and Challenges. World Neurosurg 91, 592–596.e2. doi:10.1016/j.wneu.2016.04.132
+* Available Reference Tables
+| measurement        | item | fitting distribution | min age | max age |
+|--------------------+------+----------------------+---------+---------|
+| [[file:Head-circumference.org][Head circumference]] | hc   | BCCG                 |       0 | 2       |
+* R Object
+ - ethiop.ref
