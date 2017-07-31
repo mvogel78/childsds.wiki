@@ -4,10 +4,10 @@
 * Available Reference Tables
 | measurement                           | item | fitting distribution | min age | max age |
 |---------------------------------------+------+----------------------+---------+---------|
-| ferritin (ng/mL)                      | ferr | BCPE                 |       4 |   17.91 |
-| hemoglobin (mmol/l)                   | hgb  | BCPE                 |       4 |   17.91 |
-| reticulocytes (per 1000 erythrocytes) | ldl  | BCPE                 |       4 |   17.91 |
-| transferrin (g/l)                     | chol | BCPE                 |       4 |   17.91 |
+| [[file:Ferritin.org][ferritin]] (ng/mL)                      | ferr | BCPE                 |       4 |   17.91 |
+| [[file:Hemoglobin.org][hemoglobin]] (mmol/l)                   | hgb  | BCPE                 |       4 |   17.91 |
+| [[file:Reticulocytes.org][reticulocytes]] (per 1000 erythrocytes) | reti | BCPE                 |       4 |   17.91 |
+| [[file:Transferrin.org][transferrin]] (g/l)                     | chol | BCPE                 |       4 |   17.91 |
 
 * R Object
  - iron.ref
