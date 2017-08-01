@@ -1,14 +1,14 @@
-| ref object  | item | region        | min age | max age | year | comments                   |
-|-------------+------+---------------+---------+---------+------+----------------------------|
-| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | hcN  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 | 1997 | Nederlands Dutch origin    |
-| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | hcT  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Turkish origin  |
-| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | hcM  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Nederlands Moroccan origin |
-| [[file:CDC.org][cdc.ref]]     | hc   | [[file:List-of-Reference-Tables-by-Region.org#america][America]]       |       0 |       3 |      | US                         |
-| [[file:WHO.org][who.ref]]     | hc   | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |      | International              |
-| [[file:China-Zong-2013.org][zong13.ref]]  | hc   | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 | 2013 | China                      |
-| [[file:Flandern.org][belgium.ref]] | hc   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 | 1997 | Belgium (Flandern)         |
-| [[file:KiGGS.org][kiggs.ref]]   | hc   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |      | Germany                    |
-| [[file:Ethiopian-reference-tables.org][ethiop.ref]]  | hc   | [[file:List-of-Reference-Tables-by-Region.org#africa][Africa]]        |       0 |       2 | 2015 | Ethiopian                  |
-
+| ref object  | item | region        | min age | max age |      year | comments                   |
+|-------------+------+---------------+---------+---------+-----------+----------------------------|
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | hcN  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 |      1997 | Nederlands Dutch origin    |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | hcT  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 |      1997 | Nederlands Turkish origin  |
+| [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | hcM  | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 |      1997 | Nederlands Moroccan origin |
+| [[file:CDC.org][cdc.ref]]     | hc   | [[file:List-of-Reference-Tables-by-Region.org#america][America]]       |       0 |       3 |           | US                         |
+| [[file:WHO.org][who.ref]]     | hc   | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |           | International              |
+| [[file:China-Zong-2013.org][zong13.ref]]  | hc   | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 |      2013 | China                      |
+| [[file:Flandern.org][belgium.ref]] | hc   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 |      1997 | Belgium (Flandern)         |
+| [[file:KiGGS.org][kiggs.ref]]   | hc   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |           | Germany                    |
+| [[file:Ethiopian-reference-tables.org][ethiop.ref]]  | hc   | [[file:List-of-Reference-Tables-by-Region.org#africa][Africa]]        |       0 |       2 |      2015 | Ethiopian                  |
+| [[file:Preterm-reference-tables.org][preterm.ref]] | hc   | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |    -0.3 |       0 | 1998-2006 | US                         |
 
 
