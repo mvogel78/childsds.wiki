@@ -7,9 +7,10 @@
 | measurement         | item       | fitting distribution | min age | max age |
 |---------------------+------------+----------------------+---------+---------|
 | [[file:BMI.org][BMI]]                 | bmi_bundak | BCCG                 |       6 |      18 |
+| [[file:Height.org][Height]]              | height     | BCCG                 |       6 |      18 |
+| [[file:Weight.org][Weight]]              | weight     | BCCG                 |       6 |      18 |
 | [[file:Waist-circumference.org][Waist circumference]] | wc_hati    | BCCG                 |       7 |      17 |
 |---------------------+------------+----------------------+---------+---------|
 
 * R Object
-
   - turkish.ref

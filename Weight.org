@@ -18,3 +18,4 @@
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightT    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 |      1997 | Nederlands Turkish origin  |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | weightM    | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      20 |      1997 | Nederlands Moroccon origin |
 | [[file:Preterm-reference-tables.org][preterm.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |    -0.3 |       0 | 1998-2006 | US                         |
+| [[file:Turkey.org][turkish.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]  |       6 |      18 |      2006 | Turkey                     |

@@ -18,4 +18,4 @@
 | [[file:WHO.org][who.ref]]     | height     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |           | International              |
 | [[file:WHO-2007.org][who2007.ref]] | height     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       5 |      19 |      2007 | International              |
 | [[file:Preterm-reference-tables.org][preterm.ref]] | length     | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |    -0.3 |       0 | 1998-2006 | US                         |
-
+| [[file:Turkey.org][turkish.ref]] | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]  |       6 |      18 |      2006 | Turkey                     |
