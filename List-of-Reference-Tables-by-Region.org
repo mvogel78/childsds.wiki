@@ -9,7 +9,7 @@
 ** Ethiopia
 | Reference                             | comments | pubmed link | childsds ref information |
 |---------------------------------------+----------+-------------+--------------------------|
-| Head circumference Ethiopian Children |          | [[https://www.ncbi.nlm.nih.gov/pubmed/26342781][26342781]]    | ethiop.ref               |
+| Head circumference Ethiopian Children |          | [[https://www.ncbi.nlm.nih.gov/pubmed/26342781][26342781]]    | [[file:Ethiopian-reference-tables.org][ethiop.ref]]               |
 
 * America
 ** Colombia
@@ -17,11 +17,11 @@
 |---------------------+--------------------------+-------------+--------------------------+------|
 | Colombian Skinfolds | subscapular and tricepts | [[https://www.ncbi.nlm.nih.gov/pubmed/27669294][27669294]]    | [[file:Colombia-Skinfolds.org][colombia_sf.ref]]                         |      |
 ** US
-| Reference                     | comments                           | pubmed link | childsds ref information |      year |
-|-------------------------------+------------------------------------+-------------+--------------------------+-----------|
-| 2000 CDC Growth Charts        | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |             | [[file:CDC.org][cdc.ref]]                  |           |
-| Sharma waist, Waist-to-Height |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/26331767][26331767]]    | [[file:Sharma-2015.org][us.ref]]                   |      2015 |
-| BMI Preterm                   |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/25687149][25687149]]    | [[file:Preterm-reference-tables.org][preterm.ref]]              | 1998-2006 |
+| Reference                     | comments                           | pubmed link       | childsds ref information |      year |
+|-------------------------------+------------------------------------+-------------------+--------------------------+-----------|
+| 2000 CDC Growth Charts        | [[https://www.cdc.gov/growthcharts/cdc_charts.htm][National health statistics reports]] |                   | [[file:CDC.org][cdc.ref]]                  |           |
+| Sharma waist, Waist-to-Height |                                    | [[https://www.ncbi.nlm.nih.gov/pubmed/26331767][26331767]]          | [[file:Sharma-2015.org][us.ref]]                   |      2015 |
+| Preterm                       | bmi, height, weight, hc            | [[https://www.ncbi.nlm.nih.gov/pubmed/25687149][25687149]] [[https://www.ncbi.nlm.nih.gov/pubmed/20100760][20100760]] | [[file:Preterm-reference-tables.org][preterm.ref]]              | 1998-2006 |
 
 * Asia
 ** China
@@ -41,10 +41,11 @@
 
 
 ** Turkey
-| Reference                      | comments | pubmed link | childsds ref information |
-|--------------------------------+----------+-------------+--------------------------|
-| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    | [[file:Turkey.org][turkish.ref]]              |
-|                                |          |             |                          |
+| Reference                      | comments                                 | pubmed link                 | childsds ref information | year      |
+|--------------------------------+------------------------------------------+-----------------------------+--------------------------+-----------|
+| Reference tables anthropometry | height, weight, bmi, waist circumference | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]] [[https://www.ncbi.nlm.nih.gov/pubmed/16449026][16449026]]  [[https://www.ncbi.nlm.nih.gov/pubmed/17129974][17129974]] | [[file:Turkey.org][turkish.ref]]              | 2006/2008 |
+
+
 
 
 * Europe
@@ -77,10 +78,10 @@
 | References from rural Portugal |          |             | [[file:Portugal.org][portug.ref]]               |
 
 ** Turkey
-| Reference                      | comments | pubmed link | childsds ref information |
-|--------------------------------+----------+-------------+--------------------------|
-| Waist and BMI reference tables |          | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]]    | [[file:Turkey.org][turkish.ref]]              |
-|                                |          |             |                          |
+| Reference                      | comments                                 | pubmed link                 | childsds ref information | year      |
+|--------------------------------+------------------------------------------+-----------------------------+--------------------------+-----------|
+| Reference tables anthropometry | height, weight, bmi, waist circumference | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]] [[https://www.ncbi.nlm.nih.gov/pubmed/16449026][16449026]]  [[https://www.ncbi.nlm.nih.gov/pubmed/17129974][17129974]] | [[file:Turkey.org][turkish.ref]]              | 2006/2008 |
+
 
 ** UK
 | Reference | comments | pubmed link | childsds ref information |
