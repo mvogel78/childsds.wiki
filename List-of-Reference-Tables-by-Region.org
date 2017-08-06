@@ -35,9 +35,9 @@
 | Reference table waist circumference of Japanese Children | waist circumference top iliac crest and max waist narrowing | [[https://www.ncbi.nlm.nih.gov/pubmed/17089087][17089087]]    | [[file:Japan.org][japanese.ref]]             | 2007 |
 | Reference table igf1                                     | igf1 male/female age 0-77                                   | [[https://www.ncbi.nlm.nih.gov/pubmed/22673406][22673406]]    | [[file:Japan-Laboratory-Reference-Tables.org][japan_lab.ref]]            | 2012 |
 ** Saudi Arabia
-| Reference    | comments            | pubmed link | childsds ref information | year |
-|--------------+---------------------+-------------+--------------------------+------|
-| Saudi Arabia | BMI, height, weight |             | [[file:Saudi-Arabian-Reference-Tables.org][saudi.ref]]                | 2016 |
+| Reference    | comments                                                   | pubmed link | childsds ref information | year |
+|--------------+------------------------------------------------------------+-------------+--------------------------+------|
+| Saudi Arabia | BMI, height, weight, head circumference, weight for length |             | [[file:Saudi-Arabian-Reference-Tables.org][saudi.ref]]                | 2016 |
 
 
 ** Turkey
