@@ -4,6 +4,7 @@
 | [[file:CDC.org][cdc.ref]]     | height2_10 | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       2 |      20 |           | US                         |
 | [[file:China-Zong-2013.org][zong13.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 |      2013 | China                      |
 | [[file:Saudi-Arabian-Reference-Tables.org][saudi.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       5 |      18 |      2016 | Saudi Arabia               |
+| [[file:Saudi-Arabian-Reference-Tables.org][saudi.ref]]   | ps_height  | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |       5 |      2016 | Saudi Arabia               |
 | [[Portugal.org][portug.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       7 |      17 |           | Portugal                   |
 | [[KiGGS.org][kiggs.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |           | Germany                    |
 | [[file:Kromeyer-Hauschild.org][kro.ref]]     | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      92 |           | Germany                    |

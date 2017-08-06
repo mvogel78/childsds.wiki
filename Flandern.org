@@ -4,14 +4,14 @@
 
 * Available Reference Tables
 
-| measurement        | item   | fitting distribution | min age | max age |
-|--------------------+--------+----------------------+---------+---------|
-| [[file:BMI.org][BMI]]                | bmi    | BCCG                 |       2 |      21 |
-| [[file:Height.org][Height]]             | height | BCCG                 |       0 |      21 |
-| [[file:Weight.org][Weight]]             | weight | BCCG                 |       0 |      21 |
-|--------------------+--------+----------------------+---------+---------|
-| [[file:Head-circumference.org][Head circumference]] | hc     | BCCG                 |       0 |      20 |
-|--------------------+--------+----------------------+---------+---------|
+| measurement        | item   | fitting distribution | min age | max age |      year |
+|--------------------+--------+----------------------+---------+---------+-----------|
+| [[file:BMI.org][BMI]]                | bmi    | BCCG                 |       2 |      21 | 2002-2004 |
+| [[file:Height.org][Height]]             | height | BCCG                 |       0 |      21 | 2002-2004 |
+| [[file:Weight.org][Weight]]             | weight | BCCG                 |       0 |      21 | 2002-2004 |
+|--------------------+--------+----------------------+---------+---------+-----------|
+| [[file:Head-circumference.org][Head circumference]] | hc     | BCCG                 |       0 |      20 |           |
+|--------------------+--------+----------------------+---------+---------+-----------|
 
 
 
