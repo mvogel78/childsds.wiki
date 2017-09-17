@@ -8,6 +8,7 @@
 | [[file:Turkey.org][turkish.ref]] | bmi_bundak | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]  |       6 |      18 |           | Turkey                     |
 | [[KiGGS.org][kiggs.ref]]   | bmi        | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |           | Germany                    |
 | [[file:Kromeyer-Hauschild.org][kro.ref]]     | bmi        | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      92 |           | Germany                    |
+| [[file:UK_1990.org][uk1990.ref]]  | bmi        | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.13 |      23 |      1990 | UK                         |
 | [[file:UK_WHO.org][ukwho.ref]]   | bmi        | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.04 |      20 |           | UK/International           |
 | [[file:Flandern.org][belgium.ref]] | bmi        | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      21 |           | Belgium (Flandern)         |
 | [[file:Nederlands-4th-Dutch-Growth-Study.org][nl4.ref]]     | bmiN       | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 |      1997 | Nederlands Dutch origin    |

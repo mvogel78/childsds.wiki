@@ -47,7 +47,6 @@
 
 
 
-
 * Europe
 ** Belgium
 | Reference           | comments                                | pubmed link | childsds ref information |
@@ -82,8 +81,9 @@
 |--------------------------------+------------------------------------------+-----------------------------+--------------------------+-----------|
 | Reference tables anthropometry | height, weight, bmi, waist circumference | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]] [[https://www.ncbi.nlm.nih.gov/pubmed/16449026][16449026]]  [[https://www.ncbi.nlm.nih.gov/pubmed/17129974][17129974]] | [[file:Turkey.org][turkish.ref]]              | 2006/2008 |
 
-
 ** UK
 | Reference | comments | pubmed link | childsds ref information |
 |-----------+----------+-------------+--------------------------|
 | UK/WHO    |          |             | [[file:UK_WHO.org][ukwho.ref]]                |
+| UK 1990   |          | [[https://www.ncbi.nlm.nih.gov/pubmed/9496720][9496720]]     | [[file:UK_1990.org][uk1990.ref]]               |
+

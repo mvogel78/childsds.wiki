@@ -8,6 +8,7 @@
 | [[file:Japan.org][japan.ref]]   | wc2_ino | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]         |       6 |      18 | 2007 | Japan (top iliac crest)     |
 | [[file:Kromeyer-Hauschild.org][kro.ref]]     | waist   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]       |      11 |      18 |      | Germany                     |
 | [[file:KiGGS.org][kiggs.ref]]   | waist   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]       |      11 |      18 |      | Germany                     |
+| [[file:UK_1990.org][uk1990.ref]]  | waist   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]       |       3 |      17 | 1990 | UK                          |
 | [[Portugal.org][portug.ref]]  | wc      | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]       |       7 |      17 |      | Portugal                    |
-| [[file:Turkey.org][turkish.ref]] | wc_hati | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]] |       7 |      17 |      | Turkey              |
+| [[file:Turkey.org][turkish.ref]] | wc_hati | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]  [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]] |       7 |      17 |      | Turkey                      |
 

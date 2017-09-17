@@ -1,0 +1,25 @@
+* Related Publications
+  - Cole, T.J., Freeman, J.V., Preece, M.A., 1998. British 1990 growth reference centiles for weight, height, body mass index and head circumference fitted by maximum penalized likelihood. Statistics in medicine 17, 407–429.
+  - Cole, T.J., Freeman, J.V., Preece, M.A., 1995. Body mass index reference curves for the UK, 1990. Archives of disease in childhood 73, 25–29.
+
+* Available References
+
+| measurement        | item      | fitting distribution | min age | max age |
+|--------------------+-----------+----------------------+---------+---------|
+| [[file:BMI.org][BMI]]                | bmi       | BCCG                 |   -0.13 |      23 |
+| [[file:Height.org][Height]]             | height    | BCCG                 |   -0.13 |      23 |
+| [[file:Weight.org][Weight]]             | weight    | BCCG                 |   -0.33 |      23 |
+| [[file:Sitting-height.org][Sitting height]]     | sith      | BCCG                 |       0 |      23 |
+|--------------------+-----------+----------------------+---------+---------|
+| [[file:Head-circumference.org][Head circumference]] | hc        | BCCG                 |   -0.33 |      23 |
+|--------------------+-----------+----------------------+---------+---------|
+| [[file:Leg-length.org][Leg length]]         | leglength | BCCG                 |       0 |      23 |
+|--------------------+-----------+----------------------+---------+---------|
+| [[file:Waist-circumference.org][Waist]]              | waist     | BCCG                 |       3 |      17 |
+|--------------------+-----------+----------------------+---------+---------|
+| [[file:Body-fat.org][Body fat]]           | bodyfat   | BCCG                 |    4.75 |   19.83 |
+|--------------------+-----------+----------------------+---------+---------|
+
+* R Object
+
+  - uk1990.ref

@@ -2,4 +2,5 @@
 |------------+---------+--------+---------+---------+------+----------|
 | [[file:KiGGS.org][kiggs.ref]]  | bodyfat | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       8 |      18 |      | Germany  |
 | [[Portugal.org][portug.ref]] | bodyfat | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |       7 |      17 |      | Portugal |
+| [[file:UK_1990.org][uk1990.ref]] | bodyfat | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]] |    4.75 |    19.8 | 1990 | UK       |
 

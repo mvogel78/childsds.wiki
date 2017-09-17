@@ -9,6 +9,7 @@
 | [[KiGGS.org][kiggs.ref]]   | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |           | Germany                    |
 | [[file:Kromeyer-Hauschild.org][kro.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      92 |           | Germany                    |
 | [[Portugal.org][portug.ref]]  | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       7 |      17 |           | Portugal                   |
+| [[file:UK_1990.org][uk1990.ref]]  | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      23 |      1990 | UK                         |
 | [[file:UK_WHO.org][ukwho.ref]]   | weight     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    -0.3 |      20 |           | UK/International           |
 | [[file:WHO.org][who.ref]]     | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       0 |       5 |           | International              |
 | [[file:WHO-2007.org][who2007.ref]] | weight     | [[file:List-of-Reference-Tables-by-Region.org#international][International]] |       5 |      19 |      2007 | International              |

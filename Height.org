@@ -8,6 +8,7 @@
 | [[Portugal.org][portug.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       7 |      17 |           | Portugal                   |
 | [[KiGGS.org][kiggs.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    0.33 |      18 |           | Germany                    |
 | [[file:Kromeyer-Hauschild.org][kro.ref]]     | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.33 |      92 |           | Germany                    |
+| [[file:UK_1990.org][uk1990.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |   -0.13 |      23 |      1990 | UK                         |
 | [[file:UK_WHO.org][ukwho.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |    -0.3 |      20 |           | UK/International           |
 | [[file:Flandern.org][belgium.ref]] | height     | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       0 |      21 |           | Belgium (Flandern)         |
 | [[file:Italy.org][italian.ref]] | height_N   | [[file:List-of-Reference-Tables-by-Region.org#europe][Europe]]        |       2 |      20 |      2006 | North Italy                |

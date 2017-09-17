@@ -8,11 +8,11 @@
 
 | measurement        | item   | fitting distribution | min age | max age |
 |--------------------+--------+----------------------+---------+---------|
-| BMI                | bmi    | BCCG                 |    0.04 |      20 |
-| Height             | height | BCCG                 |   -0.28 |      20 |
-| Weight             | weight | BCCG                 |   -0.33 |      20 |
+| [[file:BMI.org][BMI]]                | bmi    | BCCG                 |    0.04 |      20 |
+| [[file:Height.org][Height]]             | height | BCCG                 |   -0.28 |      20 |
+| [[file:Weight.org][Weight]]             | weight | BCCG                 |   -0.33 |      20 |
 |--------------------+--------+----------------------+---------+---------|
-| Head circumference | hc     | BCCG                 |   -0.33 | 17      |
+| [[file:Head-circumference.org][Head circumference]] | hc     | BCCG                 |   -0.33 | 17      |
 |--------------------+--------+----------------------+---------+---------|
 
 
