@@ -1,0 +1,12 @@
+* Related Publications
+  -  Bussler et al, 2017. New pediatric percentiles of liver enzyme serum levels (ALT, AST, GGT): effects of age, sex, BMI and pubertal stage. Hepatology
+
+* Available Reference Tables
+| measurement               | item    | fitting distribution | min age | max age |
+|---------------------------+---------+----------------------+---------+---------|
+| [[file:Alanine_transaminase.org][Alanine-transferase]]       | alat_nw | BCPE                 |     0.9 |      16 |
+| [[file:Aspartat-Aminotransferase.org][Aspartat-aminotransferase]] | asat_nw | BCPE                 |     0.9 |      16 |
+| [[file:gamma-glutamyltransferase.org][gamma-glytamyltransferase]] | ggt_nw  | BCPE                 |     0.9 |      16 |
+
+* R Object
+  - life_liver.ref

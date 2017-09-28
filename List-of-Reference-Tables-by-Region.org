@@ -46,7 +46,6 @@
 | Reference tables anthropometry | height, weight, bmi, waist circumference | [[https://www.ncbi.nlm.nih.gov/pubmed/17487506][17487506]] [[https://www.ncbi.nlm.nih.gov/pubmed/16449026][16449026]]  [[https://www.ncbi.nlm.nih.gov/pubmed/17129974][17129974]] | [[file:Turkey.org][turkish.ref]]              | 2006/2008 |
 
 
-
 * Europe
 ** Belgium
 | Reference           | comments                                | pubmed link | childsds ref information |
@@ -59,6 +58,7 @@
 | KiGGS              | [[http://www.rki.de/DE/Content/Gesundheitsmonitoring/Gesundheitsberichterstattung/GBEDownloadsB/KiGGS_Referenzperzentile.html][KiGGS_Referenzperzentile]]                                                             |             | [[file:KiGGS.org][kiggs.ref]]                |      |
 | LIFE Child lipids  |                                                                                      | [[https://www.ncbi.nlm.nih.gov/pubmed/26948098][26948098]]    | [[file:LIFE-Child-lipids.org][lipids.ref]]               | 2016 |
 | LIFE Child iron    |                                                                                      |             | [[file:LIFE-Child-iron.org][iron.ref]]                 | 2016 |
+| LIFE Child iron    |                                                                                      |             | [[file:LIFE-Child-iron.org][iron.ref]]                 | 2017 |
 ** Italy
 | Reference  | comments            | pubmed link | childsds ref information | year |
 |------------+---------------------+-------------+--------------------------+------|

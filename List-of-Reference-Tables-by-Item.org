@@ -24,3 +24,6 @@
 ** [[file:Hemoglobin.org][Hemoglobin]]
 ** [[file:Reticulocytes.org][Reticulocytes]]
 ** [[file:Transferrin.org][Transferrin]]
+** [[file:gamma-glutamyltransferase.org][Gamma-glytamyltransferase]]
+** [[file:Alanine_transaminase.org][Alanine-transferase]]
+** [[file:Aspartat-Aminotransferase.org][Aspartat-Aminotransferase]]
