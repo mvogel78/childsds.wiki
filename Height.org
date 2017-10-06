@@ -1,7 +1,7 @@
 | ref object  | item       | region        | min age | max age |      year | comments                   |
 |-------------+------------+---------------+---------+---------+-----------+----------------------------|
 | [[file:CDC.org][cdc.ref]]     | height0_3  | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       0 |       3 |           | US                         |
-| [[file:CDC.org][cdc.ref]]     | height2_10 | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       2 |      20 |           | US                         |
+| [[file:CDC.org][cdc.ref]]     | height2_20 | [[file:List-of-Reference-Tables-by-Region.org#America][America]]       |       2 |      20 |           | US                         |
 | [[file:China-Zong-2013.org][zong13.ref]]  | height     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |      18 |      2013 | China                      |
 | [[file:Saudi-Arabian-Reference-Tables.org][saudi.ref]]   | height     | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       5 |      18 |      2016 | Saudi Arabia               |
 | [[file:Saudi-Arabian-Reference-Tables.org][saudi.ref]]   | ps_height  | [[file:List-of-Reference-Tables-by-Region.org#asia][Asia]]          |       0 |       5 |      2016 | Saudi Arabia               |
